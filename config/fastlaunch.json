@@ -1,0 +1,8 @@
+{
+  "memory_purge_threshold_percent": 80.0,
+  "critical_purge_threshold_percent": 92.0,
+  "enable_startup_cache_purge": true,
+  "enable_create_registries_parallel": true,
+  "enable_jsonthings_zero_search": true,
+  "parallel_worker_threads": 9
+}

@@ -1,0 +1,12 @@
+via_romana:charting_map	inventory_particles:charting_map/fallback/standard_0	0	0	8	8
+via_romana:charting_map	inventory_particles:charting_map/fallback/standard_1	8	0	8	8
+via_romana:charting_map	inventory_particles:charting_map/fallback/standard_2	16	0	8	8
+via_romana:charting_map	inventory_particles:charting_map/fallback/standard_3	24	0	8	8
+via_romana:charting_map	inventory_particles:charting_map/fallback/standard_4	32	0	8	8
+via_romana:charting_map	inventory_particles:charting_map/fallback/standard_5	40	0	8	8
+via_romana:warp_block	inventory_particles:warp_block/fallback/standard_0	48	0	8	8
+via_romana:warp_block	inventory_particles:warp_block/fallback/standard_1	56	0	8	8
+via_romana:warp_block	inventory_particles:warp_block/fallback/standard_2	64	0	8	8
+via_romana:warp_block	inventory_particles:warp_block/fallback/standard_3	72	0	8	8
+via_romana:warp_block	inventory_particles:warp_block/fallback/standard_4	80	0	8	8
+via_romana:warp_block	inventory_particles:warp_block/fallback/standard_5	88	0	8	8

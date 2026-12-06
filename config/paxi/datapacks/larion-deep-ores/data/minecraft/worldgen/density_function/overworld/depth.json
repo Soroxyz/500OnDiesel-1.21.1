@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:y_clamped_gradient",
+      "from_value": 1.5,
+      "from_y": -64,
+      "to_value": -1.5,
+      "to_y": 320
+    },
+    "argument2": "minecraft:overworld/offset"
+  },
+  "argument2": {
+    "type": "minecraft:spline",
+    "spline": {
+      "coordinate": "minecraft:overworld/continents",
+      "points": [
+        {
+          "location": -1.05,
+          "value": 0.0,
+          "derivative": 0.0
+        },
+        {
+          "location": -0.92,
+          "value": -0.45,
+          "derivative": 0.0
+        },
+        {
+          "location": -0.65,
+          "value": -0.35,
+          "derivative": 0.25
+        },
+        {
+          "location": -0.42,
+          "value": -0.15,
+          "derivative": 0.45
+        },
+        {
+          "location": -0.3,
+          "value": 0.0,
+          "derivative": 0.0
+        }
+      ]
+    }
+  }
+}

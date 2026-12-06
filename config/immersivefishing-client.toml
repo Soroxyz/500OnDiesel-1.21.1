@@ -1,0 +1,117 @@
+[hud]
+	#Hide the HUD while your line is in the water
+	hideHud = true
+	#Seconds after the bobber lands before the HUD steps aside
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	hideDelay = 1.0
+	#Hide the hotbar (and the selected item's name)
+	hideHotbar = true
+	#Hide hearts, armour, food, air and experience
+	hideStatus = true
+	#Hide the crosshair
+	hideCrosshair = true
+	#Hide the effect icons
+	hideEffects = true
+	#Hide your hand and the rod too
+	hideHand = false
+	#Hide minimaps too (Xaero's Minimap, JourneyMap). Only does something when one is installed
+	hideMinimaps = true
+	#Also hide HUD parts added by other mods (Overflowing Bars, mana bars, AppleSkin...). The HUD of fishing mods (Starcatcher, Tide) always stays
+	hideOtherModsHud = true
+	#HUD parts of other mods that always stay, by mod id or by layer id, e.g. "ftbquests" or "somemod:quest_tracker" (the log lists the ones seen)
+	keepOtherModsHud = []
+	#How the HUD leaves: FADE, SLIDE (out of the screen edge) or INSTANT. The hand cannot fade: with FADE or SLIDE it lowers out of view instead
+	#Allowed Values: FADE, SLIDE, INSTANT
+	transition = "FADE"
+	#Seconds the HUD takes to fade away
+	# Default: 0.6
+	# Range: 0.1 ~ 3.0
+	fadeOutSeconds = 0.6
+	#Seconds the HUD takes to come back when you reel in (kept quick)
+	# Default: 0.25
+	# Range: 0.05 ~ 3.0
+	fadeInSeconds = 0.25
+	#Seconds the HUD stays hidden after you reel in, so you can cast again without it popping back (0 = comes back at once). It still comes back at once if you get hurt or put the rod away
+	# Default: 5.0
+	# Range: 0.0 ~ 30.0
+	returnDelay = 5.0
+
+[camera]
+	#Zoom in slowly as a fish swims to the bobber
+	zoomOnApproach = true
+	#How much to zoom while a fish approaches, in percent of the field of view
+	# Default: 10
+	# Range: 0 ~ 50
+	approachZoom = 10
+	#How much to zoom when the fish bites, in percent
+	# Default: 18
+	# Range: 0 ~ 60
+	biteZoom = 18
+	#How fast the zoom moves (1 = default, 2 = twice as fast)
+	# Default: 1.0
+	# Range: 0.2 ~ 5.0
+	zoomSpeed = 1.0
+	#A quick, dramatic zoom out when you pull the catch in
+	catchZoomOut = true
+	#How far the catch zoom out goes, in percent
+	# Default: 14
+	# Range: 0 ~ 40
+	catchKick = 14
+	#With mods that pull the fish out alive (Fishing Real): glance down a little at it when it lands below the view, and show it lying in profile
+	glanceAtCatch = true
+
+[catch]
+	#A small, quiet moment for what you catch, sized by how rare it is
+	celebrate = true
+	#Look of the moment: OCEAN, ARCANE, HORROR or COZY
+	#Allowed Values: OCEAN, ARCANE, HORROR, COZY
+	theme = "OCEAN"
+	#How strong the glow and motes are, in percent
+	# Default: 100
+	# Range: 0 ~ 200
+	celebrationIntensity = 100
+	#How long the moment lasts (1 = default)
+	# Default: 1.0
+	# Range: 0.3 ~ 3.0
+	celebrationLength = 1.0
+	#Also for junk (sticks, boots, bowls...)
+	celebrateJunk = false
+	#For common fish (cod, salmon)
+	celebrateCommon = true
+	#For uncommon catches (pufferfish, uncommon items from other mods)
+	celebrateUncommon = true
+	#For rare catches (tropical fish, enchanted or rare items from other mods)
+	celebrateRare = true
+	#For treasure (enchanted books, name tags, saddles, nautilus shells, enchanted bows and rods)
+	celebrateEpic = true
+	#Show the catch: its icon, name and rarity
+	showName = true
+	#A tiny camera tremble for rare catches and treasure
+	shake = true
+	#How strong the tremble is, in percent
+	# Default: 100
+	# Range: 0 ~ 200
+	shakeStrength = 100
+	#A soft chime for rare catches and treasure
+	celebrationSound = false
+	#Chime volume, in percent
+	# Default: 60
+	# Range: 0 ~ 100
+	celebrationVolume = 60
+
+[compat]
+	#Fishing Real: celebrate the live fish you pull out (that mod turns catches into mobs). Only does something when Fishing Real is installed
+	fishingReal = true
+	#Aquaculture 2: rank its fish, boxes and treasure by how rare they are in its own fishing tables. Only does something when Aquaculture is installed
+	aquaculture = true
+	#Starcatcher: follow its rods and bobber (the HUD steps aside, the camera zooms on the bite and through its minigame) and rank its catches by the rarity Starcatcher gives them. Only does something when Starcatcher is installed
+	starcatcher = true
+
+[mood]
+	#Soft dark edges while fishing, to draw the eye to the water
+	vignette = true
+	#How dark the edges get, in percent
+	# Default: 35
+	# Range: 0 ~ 90
+	vignetteStrength = 35

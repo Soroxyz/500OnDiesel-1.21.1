@@ -1,0 +1,13 @@
+name = "500OnDiesel      -1.21.1"
+author = "Peter-Liam"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "bcafd7329523c3529a6e9fb0fdbcefeacdda0d79559529b013dd535e1d5a3eb9"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

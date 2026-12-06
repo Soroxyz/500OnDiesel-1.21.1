@@ -1,0 +1,448 @@
+{
+  "sound_types": {
+    "stone_ore": {
+      "volume": 1.0,
+      "pitch": 0.9,
+      "break": "minecraft:block.nether_ore.break",
+      "step": "minecraft:block.nether_ore.step",
+      "place": "minecraft:block.nether_ore.place",
+      "hit": "minecraft:block.nether_ore.hit",
+      "fall": "minecraft:block.nether_ore.fall"
+    },
+    "obsidian": {
+      "volume": 1.0,
+      "pitch": 0.7,
+      "break": "minecraft:block.deepslate.break",
+      "step": "minecraft:block.deepslate.step",
+      "place": "minecraft:block.deepslate.place",
+      "hit": "minecraft:block.deepslate.hit",
+      "fall": "minecraft:block.deepslate.fall"
+    },
+    "blackstone": {
+      "volume": 1.0,
+      "pitch": 0.9,
+      "break": "minecraft:block.deepslate.break",
+      "step": "minecraft:block.deepslate.step",
+      "place": "minecraft:block.deepslate.place",
+      "hit": "minecraft:block.deepslate.hit",
+      "fall": "minecraft:block.deepslate.fall"
+    },
+    "polished_blackstone": {
+      "volume": 1.0,
+      "pitch": 0.9,
+      "break": "minecraft:block.polished_deepslate.break",
+      "step": "minecraft:block.polished_deepslate.step",
+      "place": "minecraft:block.polished_deepslate.place",
+      "hit": "minecraft:block.polished_deepslate.hit",
+      "fall": "minecraft:block.polished_deepslate.fall"
+    },
+    "polished_blackstone_bricks": {
+      "volume": 1.0,
+      "pitch": 0.9,
+      "break": "minecraft:block.deepslate_bricks.break",
+      "step": "minecraft:block.deepslate_bricks.step",
+      "place": "minecraft:block.deepslate_bricks.place",
+      "hit": "minecraft:block.deepslate_bricks.hit",
+      "fall": "minecraft:block.deepslate_bricks.fall"
+    },
+    "end_stone_bricks": {
+      "volume": 1.0,
+      "pitch": 0.8,
+      "break": "minecraft:block.deepslate_tiles.break",
+      "step": "minecraft:block.deepslate_tiles.step",
+      "place": "minecraft:block.deepslate_tiles.place",
+      "hit": "minecraft:block.deepslate_tiles.hit",
+      "fall": "minecraft:block.deepslate_tiles.fall"
+    },
+    "quartz": {
+      "volume": 1.0,
+      "pitch": 0.9,
+      "break": "minecraft:block.calcite.break",
+      "step": "minecraft:block.calcite.step",
+      "place": "minecraft:block.calcite.place",
+      "hit": "minecraft:block.calcite.hit",
+      "fall": "minecraft:block.calcite.fall"
+    },
+    "quartz_bricks": {
+      "volume": 1.0,
+      "pitch": 1.1,
+      "break": "minecraft:block.calcite.break",
+      "step": "minecraft:block.calcite.step",
+      "place": "minecraft:block.calcite.place",
+      "hit": "minecraft:block.calcite.hit",
+      "fall": "minecraft:block.calcite.fall"
+    },
+    "grass_block": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.rooted_dirt.break",
+      "step": "minecraft:block.grass.step",
+      "place": "minecraft:block.rooted_dirt.break",
+      "hit": "minecraft:block.rooted_dirt.break",
+      "fall": "minecraft:block.grass.fall"
+    },
+    "terracotta": {
+      "volume": 1.0,
+      "pitch": 0.6,
+      "break": "minecraft:block.calcite.break",
+      "step": "minecraft:block.calcite.step",
+      "place": "minecraft:block.calcite.place",
+      "hit": "minecraft:block.calcite.hit",
+      "fall": "minecraft:block.calcite.fall"
+    },
+    "stone_brick": {
+      "volume": 1.0,
+      "pitch": 0.6,
+      "break": "minecraft:block.deepslate_tiles.break",
+      "step": "minecraft:block.deepslate_tiles.step",
+      "place": "minecraft:block.deepslate_tiles.place",
+      "hit": "minecraft:block.deepslate_tiles.hit",
+      "fall": "minecraft:block.deepslate_tiles.fall"
+    },
+    "clay_brick": {
+      "volume": 1.0,
+      "pitch": 1.3,
+      "break": "minecraft:block.nether_bricks.break",
+      "step": "minecraft:block.nether_bricks.step",
+      "place": "minecraft:block.nether_bricks.place",
+      "hit": "minecraft:block.nether_bricks.hit",
+      "fall": "minecraft:block.nether_bricks.fall"
+    },
+    "metal": {
+      "volume": 1.0,
+      "pitch": 0.6,
+      "break": "minecraft:block.copper.break",
+      "step": "minecraft:block.copper.step",
+      "place": "minecraft:block.copper.place",
+      "hit": "minecraft:block.copper.hit",
+      "fall": "minecraft:block.copper.fall"
+    },
+    "lily_pad": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.big_dripleaf.break",
+      "step": "minecraft:block.big_dripleaf.step",
+      "place": "minecraft:block.lily_pad.place",
+      "hit": "minecraft:block.big_dripleaf.hit",
+      "fall": "minecraft:block.big_dripleaf.fall"
+    },
+    "small_object": {
+      "volume": 1.0,
+      "pitch": 0.8,
+      "break": "minecraft:block.candle.break",
+      "step": "minecraft:block.candle.step",
+      "place": "minecraft:block.candle.place",
+      "hit": "minecraft:block.candle.hit",
+      "fall": "minecraft:block.candle.fall"
+    },
+    "bell": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.bell.use",
+      "step": "minecraft:block.metal.step",
+      "place": "minecraft:block.bell.use",
+      "hit": "minecraft:block.copper.hit",
+      "fall": "minecraft:block.bell.resonate"
+    },
+    "vanilla_hanging_roots": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.hanging_roots.break",
+      "step": "minecraft:block.hanging_roots.step",
+      "place": "minecraft:block.hanging_roots.place",
+      "hit": "minecraft:block.hanging_roots.hit",
+      "fall": "minecraft:block.hanging_roots.fall"
+    },
+    "vanilla_nether_gold_ore": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.nether_gold_ore.break",
+      "step": "minecraft:block.nether_gold_ore.step",
+      "place": "minecraft:block.nether_gold_ore.place",
+      "hit": "minecraft:block.nether_gold_ore.hit",
+      "fall": "minecraft:block.nether_gold_ore.fall"
+    },
+    "vanilla_azalea_leaves": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.azalea_leaves.break",
+      "step": "minecraft:block.azalea_leaves.step",
+      "place": "minecraft:block.azalea_leaves.place",
+      "hit": "minecraft:block.azalea_leaves.hit",
+      "fall": "minecraft:block.azalea_leaves.fall"
+    },
+    "vanilla_cherry_sapling": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.cherry_sapling.break",
+      "step": "minecraft:block.cherry_sapling.step",
+      "place": "minecraft:block.cherry_sapling.place",
+      "hit": "minecraft:block.cherry_sapling.hit",
+      "fall": "minecraft:block.cherry_sapling.fall"
+    },
+    "vanilla_bone_block": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.bone_block.break",
+      "step": "minecraft:block.bone_block.step",
+      "place": "minecraft:block.bone_block.place",
+      "hit": "minecraft:block.bone_block.hit",
+      "fall": "minecraft:block.bone_block.fall"
+    },
+    "vanilla_wet_grass": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.wet_grass.break",
+      "step": "minecraft:block.wet_grass.step",
+      "place": "minecraft:block.wet_grass.place",
+      "hit": "minecraft:block.wet_grass.hit",
+      "fall": "minecraft:block.wet_grass.fall"
+    },
+    "vanilla_shroomlight": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.shroomlight.break",
+      "step": "minecraft:block.shroomlight.step",
+      "place": "minecraft:block.shroomlight.place",
+      "hit": "minecraft:block.shroomlight.hit",
+      "fall": "minecraft:block.shroomlight.fall"
+    },
+    "vanilla_netherrack": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.netherrack.break",
+      "step": "minecraft:block.netherrack.step",
+      "place": "minecraft:block.netherrack.place",
+      "hit": "minecraft:block.netherrack.hit",
+      "fall": "minecraft:block.netherrack.fall"
+    },
+    "vanilla_basalt": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.basalt.break",
+      "step": "minecraft:block.basalt.step",
+      "place": "minecraft:block.basalt.place",
+      "hit": "minecraft:block.basalt.hit",
+      "fall": "minecraft:block.basalt.fall"
+    },
+    "vanilla_tuff": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.tuff.break",
+      "step": "minecraft:block.tuff.step",
+      "place": "minecraft:block.tuff.place",
+      "hit": "minecraft:block.tuff.hit",
+      "fall": "minecraft:block.tuff.fall"
+    },
+    "vanilla_vine": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.vine.break",
+      "step": "minecraft:block.vine.step",
+      "place": "minecraft:block.vine.place",
+      "hit": "minecraft:block.vine.hit",
+      "fall": "minecraft:block.vine.fall"
+    },
+    "vanilla_netherite_block": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.netherite_block.break",
+      "step": "minecraft:block.netherite_block.step",
+      "place": "minecraft:block.netherite_block.place",
+      "hit": "minecraft:block.netherite_block.hit",
+      "fall": "minecraft:block.netherite_block.fall"
+    },
+    "vanilla_amethyst": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.amethyst_block.break",
+      "step": "minecraft:block.amethyst_block.step",
+      "place": "minecraft:block.amethyst_block.place",
+      "hit": "minecraft:block.amethyst_block.hit",
+      "fall": "minecraft:block.amethyst_block.fall"
+    },
+    "vanilla_coral_block": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.coral_block.break",
+      "step": "minecraft:block.coral_block.step",
+      "place": "minecraft:block.coral_block.place",
+      "hit": "minecraft:block.coral_block.hit",
+      "fall": "minecraft:block.coral_block.fall"
+    },
+    "vanilla_rooted_dirt": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.rooted_dirt.break",
+      "step": "minecraft:block.rooted_dirt.step",
+      "place": "minecraft:block.rooted_dirt.place",
+      "hit": "minecraft:block.rooted_dirt.hit",
+      "fall": "minecraft:block.rooted_dirt.fall"
+    },
+    "vanilla_wart_block": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.wart_block.break",
+      "step": "minecraft:block.wart_block.step",
+      "place": "minecraft:block.wart_block.place",
+      "hit": "minecraft:block.wart_block.hit",
+      "fall": "minecraft:block.wart_block.fall"
+    },
+    "vanilla_stem": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.stem.break",
+      "step": "minecraft:block.stem.step",
+      "place": "minecraft:block.stem.place",
+      "hit": "minecraft:block.stem.hit",
+      "fall": "minecraft:block.stem.fall"
+    },
+    "vanilla_crop": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "break": "minecraft:block.crop.break",
+      "step": "minecraft:block.grass.step",
+      "place": "minecraft:item.crop.plant",
+      "hit": "minecraft:block.grass.hit",
+      "fall": "minecraft:block.grass.fall"
+    }
+  },
+  "rules": [
+    {
+      "target": "#minecraft:small_flowers",
+      "sound_type": "vanilla_hanging_roots"
+    },
+    {
+      "target": "#bbsf:stone_ores",
+      "sound_type": "stone_ore"
+    },
+    {
+      "target": "#bbsf:raw_ores",
+      "sound_type": "vanilla_nether_gold_ore"
+    },
+    {
+      "target": "#bbsf:leaves",
+      "sound_type": "vanilla_azalea_leaves"
+    },
+    {
+      "target": "#bbsf:saplings",
+      "sound_type": "vanilla_cherry_sapling"
+    },
+    {
+      "target": "#bbsf:lilies",
+      "sound_type": "lily_pad"
+    },
+    {
+      "target": "#bbsf:bells",
+      "sound_type": "bell"
+    },
+    {
+      "target": "#bbsf:bones",
+      "sound_type": "vanilla_bone_block"
+    },
+    {
+      "target": "#bbsf:wet",
+      "sound_type": "vanilla_wet_grass"
+    },
+    {
+      "target": "#bbsf:shrooms",
+      "sound_type": "vanilla_shroomlight"
+    },
+    {
+      "target": "#bbsf:netherracks",
+      "sound_type": "vanilla_netherrack"
+    },
+    {
+      "target": "#bbsf:blackstones",
+      "sound_type": "blackstone"
+    },
+    {
+      "target": "#bbsf:polished_blackstones",
+      "sound_type": "polished_blackstone"
+    },
+    {
+      "target": "#bbsf:polished_blackstones_bricks",
+      "sound_type": "polished_blackstone_bricks"
+    },
+    {
+      "target": "#bbsf:basalt",
+      "sound_type": "vanilla_basalt"
+    },
+    {
+      "target": "#bbsf:tuff",
+      "sound_type": "vanilla_tuff"
+    },
+    {
+      "target": "#bbsf:end_stone_bricksw",
+      "sound_type": "end_stone_bricks"
+    },
+    {
+      "target": "#bbsf:obsidian",
+      "sound_type": "obsidian"
+    },
+    {
+      "target": "#bbsf:quartz",
+      "sound_type": "quartz"
+    },
+    {
+      "target": "#bbsf:quartz_bricks",
+      "sound_type": "quartz_bricks"
+    },
+    {
+      "target": "#bbsf:grass_blocks",
+      "sound_type": "grass_block"
+    },
+    {
+      "target": "#bbsf:hanging_roots",
+      "sound_type": "vanilla_hanging_roots"
+    },
+    {
+      "target": "#bbsf:vine",
+      "sound_type": "vanilla_vine"
+    },
+    {
+      "target": "#bbsf:terracotta",
+      "sound_type": "terracotta"
+    },
+    {
+      "target": "#bbsf:stone_bricks",
+      "sound_type": "stone_brick"
+    },
+    {
+      "target": "#bbsf:clay_bricks",
+      "sound_type": "clay_brick"
+    },
+    {
+      "target": "#bbsf:netherite_blocks",
+      "sound_type": "vanilla_netherite_block"
+    },
+    {
+      "target": "#bbsf:crystalls",
+      "sound_type": "vanilla_amethyst"
+    },
+    {
+      "target": "#bbsf:coralls",
+      "sound_type": "vanilla_coral_block"
+    },
+    {
+      "target": "#bbsf:rooted_dirt",
+      "sound_type": "vanilla_rooted_dirt"
+    },
+    {
+      "target": "#bbsf:wart",
+      "sound_type": "vanilla_wart_block"
+    },
+    {
+      "target": "#bbsf:stems",
+      "sound_type": "vanilla_stem"
+    },
+    {
+      "target": "#bbsf:crop",
+      "sound_type": "vanilla_crop"
+    },
+    {
+      "target": "#bbsf:small_objects",
+      "sound_type": "small_object"
+    }
+  ]
+}

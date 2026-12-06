@@ -1,0 +1,29 @@
+#Registra en el log los fallos silenciados del puente
+debug = false
+
+#Exposición a la lluvia / nieve / polvo de las ventanas dentro de subniveles
+[exposure]
+	#Evalúa la exposición en coordenadas de MUNDO (bioma real, cielo real, techos de otros subniveles)
+	worldSpaceExposure = true
+	#Milisegundos que se cachea cada comprobación de cielo (menos = más preciso, más coste)
+	# Default: 1000
+	# Range: 50 ~ 10000
+	skyCacheTtlMs = 1000
+
+#Re-malla de las secciones del subnivel cuando cambia su exposición
+[remesh]
+	#Marca las secciones como sucias cuando el subnivel cambia de bioma/cielo/lluvia
+	enabled = true
+	#Cada cuántos ticks se reevalúa la exposición de cada subnivel
+	# Default: 20
+	# Range: 5 ~ 200
+	retestTicks = 20
+
+#Niebla, condensación y escarcha dinámicas de Weather Glass sobre subniveles
+[fog]
+	#Dibuja la capa dinámica de Weather Glass en el espacio local de cada subnivel (experimental)
+	enabled = true
+	#Margen (bloques) añadido al alcance de Weather Glass para decidir si un subnivel está 'cerca'
+	# Default: 16.0
+	# Range: 0.0 ~ 128.0
+	reachMargin = 16.0

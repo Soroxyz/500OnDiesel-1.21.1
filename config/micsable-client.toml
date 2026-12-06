@@ -1,0 +1,23 @@
+#Sable x Iris compatibility - keep Sable sub-levels (vehicles) from rendering black under shaders.
+[sable_iris]
+	#Under an Iris shaderpack, build a just-edited sub-level section on the async chunk-build worker
+	#thread instead of synchronously on the render thread. Sable builds player-edited sections
+	#synchronously for responsiveness, but on the render thread Iris may not widen the vertex format
+	#to its shader (52-byte) layout, so the section bakes in the old 32-byte format and the shader
+	#renders it solid black - the 'edit the vehicle and its blocks go black' bug. The async path is
+	#the same one every other section already uses and always bakes the correct format. Costs a frame
+	#or two of latency before an edit shows (the old mesh stays until then; no flash). No effect
+	#without a shaderpack. Turn off only to confirm this is the cause. Requires Iris.
+	buildEditedSubLevelsAsyncUnderShaders = true
+
+#Sable x Voxy compatibility - sub-levels and Voxy's distant LOD terrain under shaderpacks.
+[sable_voxy]
+	#Under an Iris shaderpack, hide sub-levels behind Voxy's LOD terrain. A shaderpack with its own
+	#Voxy support (Complementary, BSL, Photon, ...) asks Voxy to keep the LOD out of the game's depth
+	#buffer, so a sub-level drawn after it has nothing to be hidden behind: a vehicle beyond a distant
+	#LOD mountain shows straight through it. With this on, the LOD depth is lent to that buffer while
+	#the game draws the world and taken back before the shaderpack reads it, so the pack's own LOD
+	#shading is untouched. Costs a few full-screen depth passes per frame, and only while at least one
+	#sub-level is loaded. No effect without a shaderpack (Voxy then writes its depth itself) or with a
+	#pack that leaves the LOD in the depth buffer. Requires Voxy and Iris.
+	subLevelsBehindLodUnderShaders = true

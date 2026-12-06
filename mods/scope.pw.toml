@@ -1,0 +1,13 @@
+name = "Scope (Zoom)"
+filename = "scope-3.2.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pNFKDyna/versions/cBZ1T0F5/scope-3.2.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "27e8f7a2531fa68581978c15779f6a859860c6ab94849dea92c5d02b629e5c6eb25161f29dccd42290e7805dc85c2420bf87164f9994e9adef37d9b502389620"
+
+[update]
+[update.modrinth]
+mod-id = "pNFKDyna"
+version = "cBZ1T0F5"

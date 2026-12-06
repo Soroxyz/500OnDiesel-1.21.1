@@ -1,0 +1,13 @@
+name = "Stackable Stew and Soup"
+filename = "stackable_stew_and_soup-neoforge-1.21.1-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zqFS0wQJ/versions/esXdfKAC/stackable_stew_and_soup-neoforge-1.21.1-2.1.0.jar"
+hash-format = "sha512"
+hash = "9ce2576e9b438e41f671d23aec4fbe129d304eabc0a80e689cce945895d1ab60370eebe8b5c5a58ff1655084dcecdb973a431208423fcd9a8f398d593058419f"
+
+[update]
+[update.modrinth]
+mod-id = "zqFS0wQJ"
+version = "esXdfKAC"

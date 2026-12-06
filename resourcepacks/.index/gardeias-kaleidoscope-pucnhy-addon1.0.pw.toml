@@ -1,0 +1,45 @@
+filename = "[21alpha_0.0.2]Gardenia's Fancy Punchy.zip"
+name = "Gardenia's Fancy Punchy!"
+side = 'client'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.20',
+    '1.20.1',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11'
+]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '21-0.0.2-alpha'
+
+[download]
+hash = '7343fc4359404d44b81a187cd4d6498bb37c6988f60d63ca0f7580e322156aa1e4b795d44e411bc6bc8cf7cb2aa443763a9e5bc535038253eb8ff3e33fd5e634'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/621q6tGg/versions/5cs6tNTJ/%5B21alpha_0.0.2%5DGardenia%27s Fancy Punchy.zip'
+
+[update.modrinth]
+mod-id = '621q6tGg'
+version = '5cs6tNTJ'
+
+[[x-prismlauncher-dependencies]]
+addonId = '8aoMKplv'
+type = 'REQUIRED'
+version = 'zst5ld2k'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Ct11Kuii'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'UMblNdlF'
+type = 'OPTIONAL'

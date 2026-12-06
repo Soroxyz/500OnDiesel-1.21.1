@@ -1,0 +1,18 @@
+filename = 'live_main_menu-1.0.0.jar'
+name = 'Live Main Menu'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '05c16cac3e8ffe155fee8bb5b114570a795f3e2898d1d05d07efd066f96d35d8f2f7d9e0d1fdc23d7557242d1d2d6def071a5a5596ac700c59304de8b104e8d9'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/mGF0Fb2a/versions/nf4d0iXX/live_main_menu-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'mGF0Fb2a'
+version = 'nf4d0iXX'

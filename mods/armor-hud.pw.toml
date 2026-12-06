@@ -1,0 +1,13 @@
+name = "Armor Hud"
+filename = "armor_hud-neoforge-3.5.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AghHBZC5/versions/4OB7ncLU/armor_hud-neoforge-3.5.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "eacca939e0c923851318400e167089abe4eb7e8cc20335c10521b164790147e1f97017452222b96026827f6909d87a1fbb1c8bcebaef90da6d34e163db869193"
+
+[update]
+[update.modrinth]
+mod-id = "AghHBZC5"
+version = "4OB7ncLU"

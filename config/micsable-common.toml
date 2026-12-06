@@ -1,0 +1,34 @@
+#Immersive Portals x Sable - vehicles and portals.
+[immersive_portals]
+	#What happens to the parts of a straddling vehicle that pass BESIDE a portal frame instead of
+	#through its doorway (an L-shaped hull whose arm misses the opening).
+	#STAY_REAL: the arm stays whole and solid on the side the ship is really on and hops across
+	#the instant the ship's pivot does. SPLIT_AT_PLANE: the portal plane splits everything as if
+	#the doorway were infinite; the arm is sliced at the plane and its far part is drawn and
+	#standable at the far frame, where it can overlap far-side terrain.
+	#Allowed Values: STAY_REAL, SPLIT_AT_PLANE
+	sideArmMode = "STAY_REAL"
+	#Light a vehicle by where each part of it is drawn, at draw time.
+	#A vehicle standing in a portal is then lit by both worlds at once - the half in the Nether by the
+	#Nether, the half in the Overworld by the Overworld - and when its surroundings change (out of a
+	#cave, through a portal) its light fades over instead of the whole vehicle switching in one frame.
+	#Off = the older behaviour: one light value per vehicle, built into its mesh, which a vehicle in a
+	#doorway keeps from the side it entered until it is all the way through. Works with and without a
+	#shader pack; a pack that reads light coordinates in a non-standard way gets the older behaviour
+	#automatically. Client-side; applies within half a second.
+	hullLightPerPortalSide = true
+	#Keep a Create Aeronautics balloon's lift the same on both sides of a portal.
+	#Sable works out air pressure per dimension from that dimension's sea level and height, so the
+	#same height means different air in the Overworld and the Nether - and none at all near the
+	#Nether's roof, which is where a portal built up in the sky usually leads. A ship that hovers on
+	#one side therefore sinks (or climbs) after crossing, with all its gas intact. With this on, a
+	#vehicle remembers the pressure it crossed with: its balloons read the air as if it were still at
+	#the height it left, so it floats where it comes out. Off = each dimension's own pressure applies
+	#the moment the vehicle arrives. Server-side; in singleplayer it is this file.
+	balloonLiftContinuity = true
+	#Write this patch's diagnostic lines to the log: traces of vehicles crossing portals, lighting and
+	#block-entity probes. They exist for bug reports and can add several lines a second while a
+	#vehicle is near a portal, so they are off by default. When reporting a problem, turn this on,
+	#reproduce it, and attach the log. Warnings, errors and one line per vehicle crossing are always
+	#logged. Applies without a restart.
+	debugLogging = false

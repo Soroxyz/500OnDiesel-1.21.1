@@ -1,0 +1,18 @@
+filename = 'Undopia_3D_Doors_1.21.11_v.1.1.zip'
+name = 'Undopia 3D Doors'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1'
+
+[download]
+hash = '7b91b18a87922ea6e9d60eca6e48dd9bfbd11e476818f6b050fa09436a677c99e66aa446d9e14ef2b118d46df198ccd037bd372eaddf7badb741d8ff2ddf6ab5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/e5jnoI0R/versions/I1zcFE4H/Undopia_3D_Doors_1.21.11_v.1.1.zip'
+
+[update.modrinth]
+mod-id = 'e5jnoI0R'
+version = 'I1zcFE4H'

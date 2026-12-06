@@ -1,0 +1,12 @@
+smc:friends_drink	inventory_particles:friends_drink/fallback/standard_0	0	0	8	8
+smc:friends_drink	inventory_particles:friends_drink/fallback/standard_1	8	0	8	8
+smc:friends_drink	inventory_particles:friends_drink/fallback/standard_2	16	0	8	8
+smc:friends_drink	inventory_particles:friends_drink/fallback/standard_3	24	0	8	8
+smc:friends_drink	inventory_particles:friends_drink/fallback/standard_4	32	0	8	8
+smc:friends_drink	inventory_particles:friends_drink/fallback/standard_5	40	0	8	8
+smc:ice_tea	inventory_particles:ice_tea/fallback/standard_0	48	0	8	8
+smc:ice_tea	inventory_particles:ice_tea/fallback/standard_1	56	0	8	8
+smc:ice_tea	inventory_particles:ice_tea/fallback/standard_2	64	0	8	8
+smc:ice_tea	inventory_particles:ice_tea/fallback/standard_3	72	0	8	8
+smc:ice_tea	inventory_particles:ice_tea/fallback/standard_4	80	0	8	8
+smc:ice_tea	inventory_particles:ice_tea/fallback/standard_5	88	0	8	8

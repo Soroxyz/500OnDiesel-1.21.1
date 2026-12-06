@@ -1,0 +1,8 @@
+{
+  "enabled": false,
+  "generationRadius": 128,
+  "update_interval": 10,
+  "maxQueueSize": 20000,
+  "maxActiveTasks": 4,
+  "showF3MenuStats": true
+}

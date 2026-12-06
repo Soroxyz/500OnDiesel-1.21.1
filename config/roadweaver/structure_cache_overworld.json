@@ -1,0 +1,1210 @@
+{
+  "structures": [
+    {
+      "id": "minecraft:abandoned_camp_bamboo_jungle",
+      "displayName": "Abandoned Camp Bamboo Jungle",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_birch_forest",
+      "displayName": "Abandoned Camp Birch Forest",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_cherry_grove",
+      "displayName": "Abandoned Camp Cherry Grove",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_dappled_forest",
+      "displayName": "Abandoned Camp Dappled Forest",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_flower_forest",
+      "displayName": "Abandoned Camp Flower Forest",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_forest",
+      "displayName": "Abandoned Camp Forest",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_meadow",
+      "displayName": "Abandoned Camp Meadow",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_old_growth_birch_forest",
+      "displayName": "Abandoned Camp Old Growth Birch Forest",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_old_growth_pine_taiga",
+      "displayName": "Abandoned Camp Old Growth Pine Taiga",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_old_growth_spruce_taiga",
+      "displayName": "Abandoned Camp Old Growth Spruce Taiga",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_savanna",
+      "displayName": "Abandoned Camp Savanna",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_snowy_taiga",
+      "displayName": "Abandoned Camp Snowy Taiga",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_sparse_jungle",
+      "displayName": "Abandoned Camp Sparse Jungle",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_swamp",
+      "displayName": "Abandoned Camp Swamp",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_taiga",
+      "displayName": "Abandoned Camp Taiga",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_windswept_forest",
+      "displayName": "Abandoned Camp Windswept Forest",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:abandoned_camp_wooded_badlands",
+      "displayName": "Abandoned Camp Wooded Badlands",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ancient_city",
+      "displayName": "Ancient City",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:buried_treasure",
+      "displayName": "Buried Treasure",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:desert_pyramid",
+      "displayName": "Desert Pyramid",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:igloo",
+      "displayName": "Igloo",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:jungle_pyramid",
+      "displayName": "Jungle Pyramid",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:mansion",
+      "displayName": "Mansion",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:mineshaft",
+      "displayName": "Mineshaft",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:mineshaft_mesa",
+      "displayName": "Mineshaft Mesa",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:monument",
+      "displayName": "Monument",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ocean_ruin_cold",
+      "displayName": "Ocean Ruin Cold",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ocean_ruin_warm",
+      "displayName": "Ocean Ruin Warm",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:pillager_outpost",
+      "displayName": "Pillager Outpost",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ruined_portal",
+      "displayName": "Ruined Portal",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ruined_portal_desert",
+      "displayName": "Ruined Portal Desert",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ruined_portal_jungle",
+      "displayName": "Ruined Portal Jungle",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ruined_portal_mountain",
+      "displayName": "Ruined Portal Mountain",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ruined_portal_ocean",
+      "displayName": "Ruined Portal Ocean",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ruined_portal_swamp",
+      "displayName": "Ruined Portal Swamp",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:shipwreck",
+      "displayName": "Shipwreck",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:shipwreck_beached",
+      "displayName": "Shipwreck Beached",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:stronghold",
+      "displayName": "Stronghold",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:swamp_hut",
+      "displayName": "Swamp Hut",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:trail_ruins",
+      "displayName": "Trail Ruins",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:trial_chambers",
+      "displayName": "Trial Chambers",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:village_desert",
+      "displayName": "Village Desert",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:village_plains",
+      "displayName": "Village Plains",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:village_savanna",
+      "displayName": "Village Savanna",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:village_snowy",
+      "displayName": "Village Snowy",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:village_taiga",
+      "displayName": "Village Taiga",
+      "isVanilla": true
+    },
+    {
+      "id": "aquamirae:pirate_outpost",
+      "displayName": "Pirate Outpost",
+      "isVanilla": false
+    },
+    {
+      "id": "aquamirae:pirate_shelter",
+      "displayName": "Pirate Shelter",
+      "isVanilla": false
+    },
+    {
+      "id": "aquamirae:pirate_ship",
+      "displayName": "Pirate Ship",
+      "isVanilla": false
+    },
+    {
+      "id": "aquamirae:shipwreck",
+      "displayName": "Shipwreck",
+      "isVanilla": false
+    },
+    {
+      "id": "aquamirae:surface/arch",
+      "displayName": "Surface/arch",
+      "isVanilla": false
+    },
+    {
+      "id": "aquamirae:surface/spiral",
+      "displayName": "Surface/spiral",
+      "isVanilla": false
+    },
+    {
+      "id": "bakery:bakery",
+      "displayName": "Bakery",
+      "isVanilla": false
+    },
+    {
+      "id": "brewery:brewfest_tent",
+      "displayName": "Brewfest Tent",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:chocolate_pit",
+      "displayName": "Chocolate Pit",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:create_copper_statue",
+      "displayName": "Create Copper Statue",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:create_dungeon_base",
+      "displayName": "Create Dungeon Base",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:create_ruined_castle",
+      "displayName": "Create Ruined Castle",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createairdrop",
+      "displayName": "Createairdrop",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createcontainer",
+      "displayName": "Createcontainer",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createcushercrane",
+      "displayName": "Createcushercrane",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createdesertwell",
+      "displayName": "Createdesertwell",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createfluidtank",
+      "displayName": "Createfluidtank",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createhouse",
+      "displayName": "Createhouse",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createlittleman",
+      "displayName": "Createlittleman",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createlosttrainstation",
+      "displayName": "Createlosttrainstation",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createminiskyvillage",
+      "displayName": "Createminiskyvillage",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createmonsterroom",
+      "displayName": "Createmonsterroom",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createoldruine",
+      "displayName": "Createoldruine",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createpickaxestatue",
+      "displayName": "Createpickaxestatue",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:createwitchhut",
+      "displayName": "Createwitchhut",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:crimsite_tower",
+      "displayName": "Crimsite Tower",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:honey_pit",
+      "displayName": "Honey Pit",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:minetrain",
+      "displayName": "Minetrain",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:pillager_boat",
+      "displayName": "Pillager Boat",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:pillagersteampunkairship",
+      "displayName": "Pillagersteampunkairship",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:towerofochrum",
+      "displayName": "Towerofochrum",
+      "isVanilla": false
+    },
+    {
+      "id": "create_structures_arise:windmill",
+      "displayName": "Windmill",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:epic_temple",
+      "displayName": "Epic Temple",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:epic_temple_large",
+      "displayName": "Epic Temple Large",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:epic_temple_ruin",
+      "displayName": "Epic Temple Ruin",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:ice_obelisk",
+      "displayName": "Ice Obelisk",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:large_dungeon",
+      "displayName": "Large Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:large_ice_dungeon",
+      "displayName": "Large Ice Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:large_igloo",
+      "displayName": "Large Igloo",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:large_sand_dungeon",
+      "displayName": "Large Sand Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:medium_ice_dungeon",
+      "displayName": "Medium Ice Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:medium_plains_dungeon",
+      "displayName": "Medium Plains Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:medium_sand_dungeon",
+      "displayName": "Medium Sand Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:plains_obelisk",
+      "displayName": "Plains Obelisk",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:sand_obelisk",
+      "displayName": "Sand Obelisk",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:small_ice_dungeon",
+      "displayName": "Small Ice Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:small_igloo",
+      "displayName": "Small Igloo",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:small_plains_dungeon",
+      "displayName": "Small Plains Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:small_sand_dungeon",
+      "displayName": "Small Sand Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "epic:witch_hut",
+      "displayName": "Witch Hut",
+      "isVanilla": false
+    },
+    {
+      "id": "farmers_structures:aquacultures_beach",
+      "displayName": "Aquacultures Beach",
+      "isVanilla": false
+    },
+    {
+      "id": "farmers_structures:aquacultures_cod",
+      "displayName": "Aquacultures Cod",
+      "isVanilla": false
+    },
+    {
+      "id": "farmers_structures:aquacultures_common",
+      "displayName": "Aquacultures Common",
+      "isVanilla": false
+    },
+    {
+      "id": "farmers_structures:cacaos",
+      "displayName": "Cacaos",
+      "isVanilla": false
+    },
+    {
+      "id": "farmers_structures:cooks",
+      "displayName": "Cooks",
+      "isVanilla": false
+    },
+    {
+      "id": "farmers_structures:cooks_moss",
+      "displayName": "Cooks Moss",
+      "isVanilla": false
+    },
+    {
+      "id": "farmers_structures:fishs_stew",
+      "displayName": "Fishs Stew",
+      "isVanilla": false
+    },
+    {
+      "id": "farmers_structures:ratatouilles",
+      "displayName": "Ratatouilles",
+      "isVanilla": false
+    },
+    {
+      "id": "farmers_structures:shepherd_farms",
+      "displayName": "Shepherd Farms",
+      "isVanilla": false
+    },
+    {
+      "id": "farmers_structures:squids",
+      "displayName": "Squids",
+      "isVanilla": false
+    },
+    {
+      "id": "farmers_structures:sushis",
+      "displayName": "Sushis",
+      "isVanilla": false
+    },
+    {
+      "id": "hybrid_aquatic:whale_fall",
+      "displayName": "Whale Fall",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:dark_oak_mineshaft",
+      "displayName": "Dark Oak Mineshaft",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:dark_oak_mineshaft_underground",
+      "displayName": "Dark Oak Mineshaft Underground",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:deep_dark_mineshaft_underground",
+      "displayName": "Deep Dark Mineshaft Underground",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:desert_mineshaft",
+      "displayName": "Desert Mineshaft",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:desert_mineshaft_underground",
+      "displayName": "Desert Mineshaft Underground",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:jungle_mineshaft",
+      "displayName": "Jungle Mineshaft",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:jungle_mineshaft_underground",
+      "displayName": "Jungle Mineshaft Underground",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:mesa_mineshaft",
+      "displayName": "Mesa Mineshaft",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:mesa_mineshaft_underground",
+      "displayName": "Mesa Mineshaft Underground",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:mineshaft",
+      "displayName": "Mineshaft",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:mineshaft_underground",
+      "displayName": "Mineshaft Underground",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:mushroom_mineshaft",
+      "displayName": "Mushroom Mineshaft",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:mushroom_mineshaft_underground",
+      "displayName": "Mushroom Mineshaft Underground",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:snowy_mineshaft",
+      "displayName": "Snowy Mineshaft",
+      "isVanilla": false
+    },
+    {
+      "id": "mmr:snowy_mineshaft_underground",
+      "displayName": "Snowy Mineshaft Underground",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:atlantis_tribune",
+      "displayName": "Atlantis Tribune",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:buried_treasure",
+      "displayName": "Buried Treasure",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:conduit_arch",
+      "displayName": "Conduit Arch",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:dragon_skeleton",
+      "displayName": "Dragon Skeleton",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:hauling_ship_1",
+      "displayName": "Hauling Ship 1",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:long_ship",
+      "displayName": "Long Ship",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:magma_block_ravine",
+      "displayName": "Magma Block Ravine",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:nether_portal_archway",
+      "displayName": "Nether Portal Archway",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:ocean_decor",
+      "displayName": "Ocean Decor",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:prismarine_dog_statue",
+      "displayName": "Prismarine Dog Statue",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:rare_travel_ship",
+      "displayName": "Rare Travel Ship",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:ruined_archway",
+      "displayName": "Ruined Archway",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:ruined_castle",
+      "displayName": "Ruined Castle",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:ruined_church",
+      "displayName": "Ruined Church",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:ruined_house",
+      "displayName": "Ruined House",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:ruins_atlantis",
+      "displayName": "Ruins Atlantis",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:sea_dragon_skeleton",
+      "displayName": "Sea Dragon Skeleton",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:ship_small",
+      "displayName": "Ship Small",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:ship_wreck_dark_oak",
+      "displayName": "Ship Wreck Dark Oak",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:ship_wreck_oak",
+      "displayName": "Ship Wreck Oak",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:ship_wreck_spruce",
+      "displayName": "Ship Wreck Spruce",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:small_ocean_temple",
+      "displayName": "Small Ocean Temple",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:sunken_ship",
+      "displayName": "Sunken Ship",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:underwater_garden",
+      "displayName": "Underwater Garden",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:underwater_shrine",
+      "displayName": "Underwater Shrine",
+      "isVanilla": false
+    },
+    {
+      "id": "mos:wanderer_raft",
+      "displayName": "Wanderer Raft",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:bridge_bridge_0",
+      "displayName": "Bridge Bridge 0",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:bridge_bridge_1",
+      "displayName": "Bridge Bridge 1",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_bench",
+      "displayName": "Roadside Bench",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_campfire",
+      "displayName": "Roadside Campfire",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_campsite_1",
+      "displayName": "Roadside Campsite 1",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_campsite_2",
+      "displayName": "Roadside Campsite 2",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_campsite_3",
+      "displayName": "Roadside Campsite 3",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_grave_easter_egg",
+      "displayName": "Roadside Grave Easter Egg",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_grave_fogg05",
+      "displayName": "Roadside Grave Fogg05",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_grave_magic_muggle",
+      "displayName": "Roadside Grave Magic Muggle",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_grave_notch",
+      "displayName": "Roadside Grave Notch",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_grave_technoblade",
+      "displayName": "Roadside Grave Technoblade",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_maid_house",
+      "displayName": "Roadside Maid House",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_sakura_coffee_house",
+      "displayName": "Roadside Sakura Coffee House",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_village",
+      "displayName": "Roadside Village",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:spawn_cabin",
+      "displayName": "Spawn Cabin",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:stone_bridge_shiqiao",
+      "displayName": "Stone Bridge Shiqiao",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:wood_bridge_jinhehuan",
+      "displayName": "Wood Bridge Jinhehuan",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:wood_bridge_shensexiangmu",
+      "displayName": "Wood Bridge Shensexiangmu",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:wood_bridge_yinghuamu",
+      "displayName": "Wood Bridge Yinghuamu",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:wood_bridge_zhuzi",
+      "displayName": "Wood Bridge Zhuzi",
+      "isVanilla": false
+    },
+    {
+      "id": "snowyspirit:gingerbread_house",
+      "displayName": "Gingerbread House",
+      "isVanilla": false
+    },
+    {
+      "id": "stellarity:old_stronghold",
+      "displayName": "Old Stronghold",
+      "isVanilla": false
+    },
+    {
+      "id": "supplementaries:galleon",
+      "displayName": "Galleon",
+      "isVanilla": false
+    },
+    {
+      "id": "supplementaries:road_sign",
+      "displayName": "Road Sign",
+      "isVanilla": false
+    }
+  ],
+  "tags": [
+    {
+      "tagId": "minecraft:abandoned_camp",
+      "displayName": "#Abandoned Camp",
+      "structureIds": [
+        "minecraft:abandoned_camp_bamboo_jungle",
+        "minecraft:abandoned_camp_birch_forest",
+        "minecraft:abandoned_camp_cherry_grove",
+        "minecraft:abandoned_camp_dappled_forest",
+        "minecraft:abandoned_camp_flower_forest",
+        "minecraft:abandoned_camp_forest",
+        "minecraft:abandoned_camp_meadow",
+        "minecraft:abandoned_camp_old_growth_birch_forest",
+        "minecraft:abandoned_camp_old_growth_pine_taiga",
+        "minecraft:abandoned_camp_old_growth_spruce_taiga",
+        "minecraft:abandoned_camp_savanna",
+        "minecraft:abandoned_camp_snowy_taiga",
+        "minecraft:abandoned_camp_sparse_jungle",
+        "minecraft:abandoned_camp_swamp",
+        "minecraft:abandoned_camp_taiga",
+        "minecraft:abandoned_camp_windswept_forest",
+        "minecraft:abandoned_camp_wooded_badlands"
+      ]
+    },
+    {
+      "tagId": "minecraft:ancient_city",
+      "displayName": "#Ancient City",
+      "structureIds": [
+        "minecraft:ancient_city"
+      ]
+    },
+    {
+      "tagId": "minecraft:cats_spawn_as_black",
+      "displayName": "#Cats Spawn As Black",
+      "structureIds": [
+        "minecraft:swamp_hut"
+      ]
+    },
+    {
+      "tagId": "minecraft:cats_spawn_in",
+      "displayName": "#Cats Spawn In",
+      "structureIds": [
+        "minecraft:swamp_hut"
+      ]
+    },
+    {
+      "tagId": "minecraft:desert_pyramid",
+      "displayName": "#Desert Pyramid",
+      "structureIds": [
+        "minecraft:desert_pyramid"
+      ]
+    },
+    {
+      "tagId": "minecraft:dolphin_located",
+      "displayName": "#Dolphin Located",
+      "structureIds": [
+        "minecraft:ocean_ruin_cold",
+        "minecraft:ocean_ruin_warm",
+        "minecraft:shipwreck",
+        "minecraft:shipwreck_beached"
+      ]
+    },
+    {
+      "tagId": "minecraft:eye_of_ender_located",
+      "displayName": "#Eye Of Ender Located",
+      "structureIds": [
+        "minecraft:stronghold",
+        "stellarity:old_stronghold"
+      ]
+    },
+    {
+      "tagId": "minecraft:igloo",
+      "displayName": "#Igloo",
+      "structureIds": [
+        "minecraft:igloo"
+      ]
+    },
+    {
+      "tagId": "minecraft:jungle_pyramid",
+      "displayName": "#Jungle Pyramid",
+      "structureIds": [
+        "minecraft:jungle_pyramid"
+      ]
+    },
+    {
+      "tagId": "minecraft:mineshaft",
+      "displayName": "#Mineshaft",
+      "structureIds": [
+        "minecraft:mineshaft",
+        "minecraft:mineshaft_mesa"
+      ]
+    },
+    {
+      "tagId": "minecraft:ocean_ruin",
+      "displayName": "#Ocean Ruin",
+      "structureIds": [
+        "minecraft:ocean_ruin_cold",
+        "minecraft:ocean_ruin_warm"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_bamboo_jungle",
+      "displayName": "#On Abandoned Camp Bamboo Jungle",
+      "structureIds": [
+        "minecraft:abandoned_camp_bamboo_jungle"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_birch_forest",
+      "displayName": "#On Abandoned Camp Birch Forest",
+      "structureIds": [
+        "minecraft:abandoned_camp_birch_forest"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_cherry_grove",
+      "displayName": "#On Abandoned Camp Cherry Grove",
+      "structureIds": [
+        "minecraft:abandoned_camp_cherry_grove"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_dappled_forest",
+      "displayName": "#On Abandoned Camp Dappled Forest",
+      "structureIds": [
+        "minecraft:abandoned_camp_dappled_forest"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_flower_forest",
+      "displayName": "#On Abandoned Camp Flower Forest",
+      "structureIds": [
+        "minecraft:abandoned_camp_flower_forest"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_swamp",
+      "displayName": "#On Abandoned Camp Swamp",
+      "structureIds": [
+        "minecraft:abandoned_camp_swamp"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_abandoned_camp_windswept_forest",
+      "displayName": "#On Abandoned Camp Windswept Forest",
+      "structureIds": [
+        "minecraft:abandoned_camp_windswept_forest"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_ancient_city_maps",
+      "displayName": "#On Ancient City Maps",
+      "structureIds": [
+        "minecraft:ancient_city"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_buried_trial_chambers_maps",
+      "displayName": "#On Buried Trial Chambers Maps",
+      "structureIds": [
+        "minecraft:trial_chambers"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_desert_pyramid_maps",
+      "displayName": "#On Desert Pyramid Maps",
+      "structureIds": [
+        "minecraft:desert_pyramid"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_jungle_pyramid_maps",
+      "displayName": "#On Jungle Pyramid Maps",
+      "structureIds": [
+        "minecraft:jungle_pyramid"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_mineshaft_maps",
+      "displayName": "#On Mineshaft Maps",
+      "structureIds": [
+        "minecraft:mineshaft"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_ocean_explorer_maps",
+      "displayName": "#On Ocean Explorer Maps",
+      "structureIds": [
+        "minecraft:monument"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_ocean_ruin_warm_maps",
+      "displayName": "#On Ocean Ruin Warm Maps",
+      "structureIds": [
+        "minecraft:ocean_ruin_warm"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_treasure_maps",
+      "displayName": "#On Treasure Maps",
+      "structureIds": [
+        "minecraft:buried_treasure"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_trial_chambers_maps",
+      "displayName": "#On Trial Chambers Maps",
+      "structureIds": [
+        "minecraft:trial_chambers"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_woodland_explorer_maps",
+      "displayName": "#On Woodland Explorer Maps",
+      "structureIds": [
+        "minecraft:mansion"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_woodland_mansion_maps",
+      "displayName": "#On Woodland Mansion Maps",
+      "structureIds": [
+        "minecraft:mansion"
+      ]
+    },
+    {
+      "tagId": "minecraft:pillager_outpost",
+      "displayName": "#Pillager Outpost",
+      "structureIds": [
+        "minecraft:pillager_outpost"
+      ]
+    },
+    {
+      "tagId": "minecraft:ruined_portal",
+      "displayName": "#Ruined Portal",
+      "structureIds": [
+        "minecraft:ruined_portal",
+        "minecraft:ruined_portal_desert",
+        "minecraft:ruined_portal_jungle",
+        "minecraft:ruined_portal_mountain",
+        "minecraft:ruined_portal_ocean",
+        "minecraft:ruined_portal_swamp"
+      ]
+    },
+    {
+      "tagId": "minecraft:shipwreck",
+      "displayName": "#Shipwreck",
+      "structureIds": [
+        "minecraft:shipwreck",
+        "minecraft:shipwreck_beached"
+      ]
+    },
+    {
+      "tagId": "minecraft:swamp_hut",
+      "displayName": "#Swamp Hut",
+      "structureIds": [
+        "minecraft:swamp_hut"
+      ]
+    },
+    {
+      "tagId": "minecraft:village",
+      "displayName": "#Village",
+      "structureIds": [
+        "minecraft:village_desert",
+        "minecraft:village_plains",
+        "minecraft:village_savanna",
+        "minecraft:village_snowy",
+        "minecraft:village_taiga"
+      ]
+    },
+    {
+      "tagId": "amendments:add_potion_cauldron",
+      "displayName": "#Add Potion Cauldron",
+      "structureIds": [
+        "minecraft:swamp_hut",
+        "snowyspirit:gingerbread_house"
+      ]
+    },
+    {
+      "tagId": "supplementaries:adventure_map_destinations",
+      "displayName": "#Adventure Map Destinations",
+      "structureIds": [
+        "minecraft:desert_pyramid",
+        "minecraft:igloo",
+        "minecraft:jungle_pyramid",
+        "minecraft:mineshaft",
+        "minecraft:mineshaft_mesa",
+        "minecraft:ocean_ruin_cold",
+        "minecraft:ocean_ruin_warm",
+        "minecraft:pillager_outpost",
+        "minecraft:ruined_portal",
+        "minecraft:ruined_portal_desert",
+        "minecraft:ruined_portal_jungle",
+        "minecraft:ruined_portal_mountain",
+        "minecraft:ruined_portal_ocean",
+        "minecraft:ruined_portal_swamp",
+        "minecraft:shipwreck",
+        "minecraft:shipwreck_beached",
+        "minecraft:swamp_hut",
+        "minecraft:village_desert",
+        "minecraft:village_plains",
+        "minecraft:village_savanna",
+        "minecraft:village_snowy",
+        "minecraft:village_taiga",
+        "snowyspirit:gingerbread_house",
+        "supplementaries:galleon"
+      ]
+    },
+    {
+      "tagId": "stellarity:prevents_lingering_potion_buff",
+      "displayName": "#Prevents Lingering Potion Buff",
+      "structureIds": [
+        "minecraft:trial_chambers"
+      ]
+    },
+    {
+      "tagId": "supplementaries:road_sign_destinations",
+      "displayName": "#Road Sign Destinations",
+      "structureIds": [
+        "minecraft:village_desert",
+        "minecraft:village_plains",
+        "minecraft:village_savanna",
+        "minecraft:village_snowy",
+        "minecraft:village_taiga"
+      ]
+    },
+    {
+      "tagId": "stellarity:stronghold",
+      "displayName": "#Stronghold",
+      "structureIds": [
+        "minecraft:stronghold",
+        "stellarity:old_stronghold"
+      ]
+    }
+  ]
+}

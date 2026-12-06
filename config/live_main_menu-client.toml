@@ -1,0 +1,6 @@
+#Whether to use the FOV defined below or the vanilla FOV.
+useCustomFov = true
+#The FOV of the camera in the live main menu.
+# Default: 70
+# Range: 30 ~ 110
+liveMainMenuFov = 90

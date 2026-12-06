@@ -1,0 +1,13 @@
+name = "Better Block Sounds Fork"
+filename = "bbsf-neoforge-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZnMA9t3T/versions/9dcgWwmY/bbsf-neoforge-1.21.1-2.0.0.jar"
+hash-format = "sha512"
+hash = "efc992275c1d615252869db0f63b5726bf81be8baedb71cbaaa276ba55ede288078c48c5e84e4dcfbd832ae342e2467f9c0de415b9d4e7943700914bfcb90a87"
+
+[update]
+[update.modrinth]
+mod-id = "ZnMA9t3T"
+version = "9dcgWwmY"

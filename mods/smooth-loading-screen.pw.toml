@@ -1,0 +1,18 @@
+filename = 'smoothloadingscreen-1.1.1+1.21.1-neoforge.jar'
+name = 'Smooth Loading Screen'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.1+1.21.1-neoforge'
+
+[download]
+hash = '03fc84c20c6eb092cc2a58a0f1d8628a82cdd59da7b6169cc09e94fb614f95d41cc2d07c7429731859180d4189ddd40997f0649f1f112717ec4c0fc0dde86b7a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/LkxC6kKT/versions/8HgKYbpK/smoothloadingscreen-1.1.1%2B1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'LkxC6kKT'
+version = '8HgKYbpK'

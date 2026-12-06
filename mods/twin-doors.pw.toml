@@ -1,0 +1,13 @@
+name = "Twin Doors"
+filename = "twin-doors-V1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/L4jblbJt/versions/yZREBPb0/twin-doors-V1.0.jar"
+hash-format = "sha512"
+hash = "7d5c573c04e548eeebae20c84f0b996a569f74abada30505c1d999158042ab80cf1828a68915af0c8ebeba81041cafb7b7dca62cd955e1f1b7fddcf2d67fd0f9"
+
+[update]
+[update.modrinth]
+mod-id = "L4jblbJt"
+version = "yZREBPb0"
