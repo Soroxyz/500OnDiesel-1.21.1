@@ -2693,6 +2693,14 @@ file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
+file = "mods/LivingWind-NeoForge-1.21.1-v1.4.2.jar"
+hash = "128f6ace6788ec2f029cd0161e5e8a1f35ab9f50de78e4f3c8784702cbf49788"
+
+[[files]]
+file = "mods/TheFastLaunch-2.0-neoforge-1.21.1.jar"
+hash = "1a0b044695e34094115692e89d8bdab58c0b6500ae7f076252c4737bb2416bc8"
+
+[[files]]
 file = "mods/accessories.pw.toml"
 hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
 metafile = true
@@ -2746,6 +2754,10 @@ metafile = true
 file = "mods/aures-farmers-structures.pw.toml"
 hash = "829820503563af8ec1a287c9e6468947e2bd09362bb834695c8311c9f9e01c7b"
 metafile = true
+
+[[files]]
+file = "mods/autumnbackport-1.0.0.jar"
+hash = "1c95ebe97ca2c21d703723f51ac37941b08c03ed6cd3e572ac51f04383c2fb2e"
 
 [[files]]
 file = "mods/backport-copper-age.pw.toml"
@@ -3103,9 +3115,8 @@ hash = "5d27f0ef493a2c5f9420fd06348aae78b91ec3bea04b61858de46c62214f6c83"
 metafile = true
 
 [[files]]
-file = "mods/framework.pw.toml"
-hash = "c1c55e0da82d36095880022acebb2ce06983862aa87c0499cace9554ead6c2f0"
-metafile = true
+file = "mods/framework-neoforge-1.21.1-0.13.11.jar"
+hash = "429ea90a162d7c25c1463ee60979e4d7b1ddb525d9384a3a2a2f45d70bda03f5"
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
@@ -3173,14 +3184,13 @@ hash = "860ffc3e1d43cfbba518fc1db00c99da187ce353301da4ad5f381181fbaef932"
 metafile = true
 
 [[files]]
-file = "mods/immersive-fishing-cinematic-camera-hidden-hud-rare.pw.toml"
-hash = "9121560a1e7a1be98a1a93c5ff26c0989ed651c3d435b7092aafd20598879248"
-metafile = true
-
-[[files]]
 file = "mods/immersive-panoramas.pw.toml"
 hash = "7ab4406a8aa1fbe7fb178e689f037bdd273ea12a2f17161c124d03d15d77c683"
 metafile = true
+
+[[files]]
+file = "mods/immersivefishing-neoforge-mc1.21.1-0.1.7.jar"
+hash = "c60719e6e7a6995073837dfdc0783a54cce4e4166bf9727789d7537abfb982f6"
 
 [[files]]
 file = "mods/inventory-particles.pw.toml"
@@ -3223,14 +3233,13 @@ hash = "3a17306d04826b25d997620380cb025b82c21d9056f319e99dfc270ef6f8d328"
 metafile = true
 
 [[files]]
-file = "mods/kaleidoscope-immersive-eating.pw.toml"
-hash = "bacc066ad264ee84107af35eb6700f5e33c1f413e7a0d0115eed4e3efbc874cf"
-metafile = true
-
-[[files]]
 file = "mods/kaleidoscope-world-liquor.pw.toml"
 hash = "2684b56eb8d6cc6f313acd227c0cadc41437e463c7daf5b67bd0932695e9a4cc"
 metafile = true
+
+[[files]]
+file = "mods/kaleidoscope_ImmersiveEating-neoforge1.21.1-1.5.6.jar"
+hash = "592f9752bb4c71d4e7d8ee5f220cac7c5748412bc3b430079e01cf1bb0e1d635"
 
 [[files]]
 file = "mods/kaleidoscopetavern.pw.toml"
@@ -3313,11 +3322,6 @@ hash = "eaa0e4195f791c61334c3ef2b0da023dc6ca6360d7a61bc5b88b9134ed2a652e"
 metafile = true
 
 [[files]]
-file = "mods/living-wind.pw.toml"
-hash = "a3d836ea9b1dba3d2355d4657e52403beca5fba42ea5abbf02de916e088c1d55"
-metafile = true
-
-[[files]]
 file = "mods/lod-server-support.pw.toml"
 hash = "3d956e0ef1597e4c4a04757cbb5d3d29a9a07a2b0d84b5a6242cf57edaa10960"
 metafile = true
@@ -3331,6 +3335,10 @@ metafile = true
 file = "mods/mafglib.pw.toml"
 hash = "d6be2abcc98f4cf57d11e8aa120c5caebb6715390ad080d624b7ab4da8c8e402"
 metafile = true
+
+[[files]]
+file = "mods/make-it-compatible-sable-neoforge-1.21.1-1.4.2.jar"
+hash = "0b487bb1e9abc268fb30a7de7ed7abc67fb855bd932c87be992ff8a32152c622"
 
 [[files]]
 file = "mods/mcqoy.pw.toml"
@@ -3478,9 +3486,8 @@ hash = "cea222cefde464e8124bd162f9a0af7380213ef6e4e17abed8f6d39f1666bc1e"
 metafile = true
 
 [[files]]
-file = "mods/refurbished-furniture.pw.toml"
-hash = "369c30036eafeb14805bc17655f9ebbeee28e49231ba475df3fe9df7fd372724"
-metafile = true
+file = "mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar"
+hash = "953a7840261eb79959769a97caa60cba2ee141700a4cbe208825268327136bdf"
 
 [[files]]
 file = "mods/resourceful-lib.pw.toml"
@@ -3508,14 +3515,8 @@ hash = "0954bf72fceaf9a15d240ee97efbeb74fe85a3bcbcf544bd09fad272869e1d87"
 metafile = true
 
 [[files]]
-file = "mods/sable-make-it-compatible.pw.toml"
-hash = "bb35d9fb1c80b0ed7732a710468afc04b62f4e5dd9e260c49e2ade3210d1a4ac"
-metafile = true
-
-[[files]]
-file = "mods/sable.pw.toml"
-hash = "c9d1f9f2e0bec4dfd10782fd3f8279ecf5ab81a6c5fdd44e7e58a5b8fad93c74"
-metafile = true
+file = "mods/sable-neoforge-1.21.1-2.0.6.jar"
+hash = "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
 
 [[files]]
 file = "mods/saddle-crafting-backport.pw.toml"
@@ -3658,11 +3659,6 @@ hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
 metafile = true
 
 [[files]]
-file = "mods/thefastlaunch-tfl.pw.toml"
-hash = "ff61be86aa243bbf6b37de531de4ee69958338f28223db2baae9300014d75eb9"
-metafile = true
-
-[[files]]
 file = "mods/trade-cycling.pw.toml"
 hash = "b2dcebb6846f2835104715e6baf93a54fb6e606f2731b2fbfa35c3dd22c01874"
 metafile = true
@@ -3737,23 +3733,16 @@ hash = "6910872a2662cdc05acd0c3fb435855fe171c69629b68b2e72f69695e2428d4b"
 metafile = true
 
 [[files]]
-file = "mods/weather-glass-x-sable-compact.pw.toml"
-hash = "9218bbc1c5f723bbc7563323c5347787a1860909695ebb9cdccc9879be7a76f3"
-metafile = true
+file = "mods/weatherglass-0.6.2-1.21.1-neoforge.jar"
+hash = "8f6e2d94f55faf7ae29483454a1743ad977a71c46834626a89498d0c71f4d5e8"
 
 [[files]]
-file = "mods/weather-glass.pw.toml"
-hash = "b45a55a436e406def1cc562bcc38a9338abe9d74fcf0d8eca3cb3121ca4194fe"
-metafile = true
+file = "mods/wgsablebridge-0.1.0.jar"
+hash = "f637c0652cecb1904029d8601f4af61e4ad76665c5bc3046a2dac4249a54fb54"
 
 [[files]]
 file = "mods/what-are-they-up-to.pw.toml"
 hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
-metafile = true
-
-[[files]]
-file = "mods/wilderness-bound-dappled-forest-backport.pw.toml"
-hash = "9eee19062b20cfb0ef1737f028d77b22de0068fe96005b9fa829e0e753e0cb82"
 metafile = true
 
 [[files]]
