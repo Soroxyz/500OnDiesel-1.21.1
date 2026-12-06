@@ -3317,11 +3317,6 @@ hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
-file = "mods/live-main-menu.pw.toml"
-hash = "eaa0e4195f791c61334c3ef2b0da023dc6ca6360d7a61bc5b88b9134ed2a652e"
-metafile = true
-
-[[files]]
 file = "mods/lod-server-support.pw.toml"
 hash = "3d956e0ef1597e4c4a04757cbb5d3d29a9a07a2b0d84b5a6242cf57edaa10960"
 metafile = true
