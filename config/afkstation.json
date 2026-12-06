@@ -38,15 +38,15 @@
   "autoDeleteHistory": true,
   "history": [
     {
-      "startedAtMs": 1796503089860,
-      "durationMs": 25398,
+      "startedAtMs": 1796574788674,
+      "durationMs": 3406,
       "cameraStyle": 0,
-      "trigger": "manual"
+      "trigger": "auto"
     },
     {
-      "startedAtMs": 1796498463103,
-      "durationMs": 119552,
-      "cameraStyle": 6,
+      "startedAtMs": 1796574574119,
+      "durationMs": 12897,
+      "cameraStyle": 0,
       "trigger": "auto"
     }
   ],

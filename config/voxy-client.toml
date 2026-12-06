@@ -10,7 +10,7 @@ useServerLod = true
 #Example: 16 = 512 chunks render distance
 # Default: 16
 # Range: 2 ~ 64
-sectionRenderDistance = 16
+sectionRenderDistance = 4
 #Sable/Create Aeronautics simulated contraption render distance as a percent of Voxy LOD distance
 #0 = vanilla distance, 100 = full Voxy LOD distance
 # Default: 50
@@ -20,16 +20,16 @@ simulatedContraptionRenderDistancePercent = 50
 #Default is based on CPU core count.
 # Default: 4
 # Range: 1 ~ 6
-serviceThreads = 4
+serviceThreads = 2
 #Subdivision size for LOD rendering (28-256)
 #Lower = more detailed LODs but more GPU load
 # Default: 64.0
 # Range: 28.0 ~ 256.0
-subDivisionSize = 64.0
+subDivisionSize = 32.0
 #Apply environmental fog to LOD terrain
 useEnvironmentalFog = true
 #Don't share threads with Sodium's chunk builder
-dontUseSodiumBuilderThreads = false
+dontUseSodiumBuilderThreads = true
 #Automatically refresh the Voxy renderer when Sodium sync indicates collapsed LOD bounds
 autoLodRecovery = true
 #LOD boundary overlap in blocks (like DH's overdraw prevention)

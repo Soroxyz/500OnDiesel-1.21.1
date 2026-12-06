@@ -24,13 +24,13 @@ third_person_offset = 0.0
 third_person_offset_sensitivity = 0.1
 # Default: -4.0
 # Range: -100.0 ~ 100.0
-third_person_cam_1_offset_x = -4.0
+third_person_cam_1_offset_x = -2.8
 # Default: 0.0
 # Range: -100.0 ~ 100.0
 third_person_cam_1_offset_y = 0.0
 # Default: 0.0
 # Range: -100.0 ~ 100.0
-third_person_cam_1_offset_z = 0.0
+third_person_cam_1_offset_z = 1.2
 third_person_cam_1_inverted = false
 third_person_cam_1_hide_gui = false
 # Default: 0.0
