@@ -95,13 +95,13 @@ shipbreaker_griefing = true
 enable_shipbreaker_spawning = true
 # Default: 30.0
 # Range: 1.0 ~ 300.0
-shipbreaker_spawn_cooldown = 30.0
+shipbreaker_spawn_cooldown = 7.0
 # Default: 10.0
 # Range: 0.0 ~ 300.0
-shipbreaker_spawn_cooldown_variance = 10.0
+shipbreaker_spawn_cooldown_variance = 4.0
 # Default: 1.0
 # Range: 1.0 ~ 60.0
-shipbreaker_spawn_retry_delay = 1.0
+shipbreaker_spawn_retry_delay = 5.0
 #Allowed Values: OVERRIDE, MERGE, NONE
 biome_spawner_mode = "OVERRIDE"
 enable_maw_spawning = true

@@ -266,6 +266,11 @@
       "isVanilla": false
     },
     {
+      "id": "betteroceanmonuments:ocean_monument",
+      "displayName": "Ocean Monument",
+      "isVanilla": false
+    },
+    {
       "id": "brewery:brewfest_tent",
       "displayName": "Brewfest Tent",
       "isVanilla": false
@@ -1059,7 +1064,8 @@
       "tagId": "minecraft:on_ocean_explorer_maps",
       "displayName": "#On Ocean Explorer Maps",
       "structureIds": [
-        "minecraft:monument"
+        "minecraft:monument",
+        "betteroceanmonuments:ocean_monument"
       ]
     },
     {
@@ -1181,10 +1187,24 @@
       ]
     },
     {
+      "tagId": "betteroceanmonuments:better_ocean_monuments",
+      "displayName": "#Better Ocean Monuments",
+      "structureIds": [
+        "betteroceanmonuments:ocean_monument"
+      ]
+    },
+    {
       "tagId": "stellarity:prevents_lingering_potion_buff",
       "displayName": "#Prevents Lingering Potion Buff",
       "structureIds": [
         "minecraft:trial_chambers"
+      ]
+    },
+    {
+      "tagId": "yungsapi:remove_magma_feature_in",
+      "displayName": "#Remove Magma Feature In",
+      "structureIds": [
+        "betteroceanmonuments:ocean_monument"
       ]
     },
     {

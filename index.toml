@@ -30,7 +30,7 @@ hash = "733a50c4a935c18257572c88cf0df06e85978671930984248d4dac1ffdfb6b19"
 
 [[files]]
 file = "config/afkstation.json"
-hash = "2ba018903f4a66d85625ffd872c93877a110aa36639fcb75013d2d92d3d6cca2"
+hash = "7b6453eab7a6911b1766ecfc7af8854933e040f2bc281f2b993799706c6d75d7"
 
 [[files]]
 file = "config/ambientsounds-client.json"
@@ -83,6 +83,10 @@ hash = "0ae9174ad0e80a9fb57bed64bfc65fa324c601e267bfe0d5d734a3b03751bdc9"
 [[files]]
 file = "config/better_fishing_bests.properties"
 hash = "39482f1ab3760c3c7c7d1619615f37f336a3d0fb682bda9fa80e1423b7946bd3"
+
+[[files]]
+file = "config/betteroceanmonuments-neoforge-1_21.toml"
+hash = "25d995ddf8f2a61c241358cd806555513d7d262a326b82eb610e01cfac1d3161"
 
 [[files]]
 file = "config/brewery-common.toml"
@@ -259,6 +263,14 @@ hash = "7c2eede09f9a2cf82bb4022fc94f08cd1e4e498210a42d3efa309ac027ae81e7"
 [[files]]
 file = "config/cristellib/bakery/structure_toggle_config.json5"
 hash = "a4d570547934ef24481b91637c8b6e838b1a797eae231852fb3895a87e309d82"
+
+[[files]]
+file = "config/cristellib/betteroceanmonuments/structure_placement_config.json5"
+hash = "6fd24ee068912d64b8f358b86ccba1f508877609b13c9e9f10c06517d8a3c1dc"
+
+[[files]]
+file = "config/cristellib/betteroceanmonuments/structure_toggle_config.json5"
+hash = "bebe3f4afdeed46372fa150cda8409c270c7444d5f7fa44448ef11ca86901aa2"
 
 [[files]]
 file = "config/cristellib/brewery/structure_placement_config.json5"
@@ -470,7 +482,7 @@ hash = "7b7ed0f6f58829fcd1c9ed4d1c7f639c63d64d1d482eb46eb45bc56d86467929"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "dda4c911768a90f539a59131ba35457dc607bb39633a401b3c2013e56f108421"
+hash = "95aa11dc86dac48559bd370da6cb0afce55e570fd06866638ef8c4e881565568"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -586,11 +598,11 @@ hash = "d3f4ceed8b6efcee8f25ccdb0d3769be5e9f6a2b838ea3ebd1e17efba970f1ab"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "dc2dc2a83f02b0ae898e510e33300a1ba0347928e1d30fc56a9dbdec3c1dc5f8"
+hash = "7972e79dcbc9a093616774c5c907e79275443be1ec6fcfe3ad7fd05207c12218"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "3e87e3b53e8b50b2bad4adaee7cdb8de98e4b90c7b24a44fea2efed782bad521"
+hash = "2509dc970fdec7f8916f6ebed1690eb8371fddb130bf827aa96e6b3ffad942a7"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -666,7 +678,7 @@ hash = "fe7ea14c792b1381b19c30955d2444a12a2e3ff89a29e15fa41e30109418e52f"
 
 [[files]]
 file = "config/inventory-particles/cache/aeronautics/atlas.png"
-hash = "d1f065921b06e956aaf7bce30125bba52ac610a28d6786bd4fd75a072ce788f2"
+hash = "24916b9309f0b947f7420a545cae8c9edfaebc3ea60b9b1e99e8d81913c1c97b"
 
 [[files]]
 file = "config/inventory-particles/cache/aeronautics/regions.txt"
@@ -690,7 +702,7 @@ hash = "65de12227ceb96dda07fd446224156ab199fde6c61fd2303269f6e7200a6a76e"
 
 [[files]]
 file = "config/inventory-particles/cache/aquamirae/atlas.png"
-hash = "828c43b4ab9d1565295ffbc43c4fe252f3fb94fb163ad765ff1ad18cad00972c"
+hash = "d6e0af8377a0481a2bb447234393aa914f4e7f3e86cd1a011f14349545219171"
 
 [[files]]
 file = "config/inventory-particles/cache/aquamirae/regions.txt"
@@ -702,7 +714,7 @@ hash = "050c376985984414c7dc06ff3c34d3e65c11283e42ecc0f0eb089aebf5240453"
 
 [[files]]
 file = "config/inventory-particles/cache/bakery/atlas.png"
-hash = "19460e94aeca71841dd1069b5523dad5b9242153b31617ebbca7c4a527204579"
+hash = "ee04d12de9bc326aa300145b0bb9ae5f5fc482e7dd53c7788f0b9d654e911e12"
 
 [[files]]
 file = "config/inventory-particles/cache/bakery/regions.txt"
@@ -714,7 +726,7 @@ hash = "52390c8a433cd8794c13b95f27bfc0013136ce78b523bc720cf64ede32f6bbdc"
 
 [[files]]
 file = "config/inventory-particles/cache/basicweapons/atlas.png"
-hash = "b4bc395468f3f94cbda3c9857fe972326e283697b38790333586e098da93c73a"
+hash = "9a32776bde1afac8cc4df762b72f715e528f559f303559ebb99d52a62f974156"
 
 [[files]]
 file = "config/inventory-particles/cache/basicweapons/regions.txt"
@@ -726,7 +738,7 @@ hash = "11c9caee6b2659be1f955af753f85d0125b43135832b2e83443ae976e4f7cbfb"
 
 [[files]]
 file = "config/inventory-particles/cache/brewery/atlas.png"
-hash = "457422c949601c9a94c9e1b79fc1bf3df064df8badfe35876337d92783979c0a"
+hash = "8540ef233f633eeef075cd4debfcc1b41d788e1d4febc7f40e39ba4262867b24"
 
 [[files]]
 file = "config/inventory-particles/cache/brewery/regions.txt"
@@ -738,7 +750,7 @@ hash = "1bb5d3ac2063f55823b563943f08dd6b3a575a1d4dd1082c146d6e5d652c02ed"
 
 [[files]]
 file = "config/inventory-particles/cache/brewinandchewin/atlas.png"
-hash = "267bf25e7eb97e4807c26deb3f2dbc7d948d70014da33014b057265c49bc8129"
+hash = "a314185f23a01c71a24e29e248f02cbe5a6c573dd4aa09a7c2ccdf0d4b4ebfcf"
 
 [[files]]
 file = "config/inventory-particles/cache/brewinandchewin/regions.txt"
@@ -750,7 +762,7 @@ hash = "111a6002618b1b5f81b933994b8ca5811267c32a821f9b0240b99625b81919df"
 
 [[files]]
 file = "config/inventory-particles/cache/comforts/atlas.png"
-hash = "59d7ecffa8fce0219ef7d5f3bf248fa400fd7b4eeafcc8d7d692c88627d002c2"
+hash = "36c8c8063bebb0b7c01cdfc7c476979d4f31abe1c5cca1eaa4201b257453bab5"
 
 [[files]]
 file = "config/inventory-particles/cache/comforts/regions.txt"
@@ -762,7 +774,7 @@ hash = "74ed50d6cedf8a19a097d7634d0deb95f43ef8aceea4e33f389a8bff2d56b7cc"
 
 [[files]]
 file = "config/inventory-particles/cache/connectedglass/atlas.png"
-hash = "e7e14e287e72116be188af8bb1b227d9b0e6f84142eaa04e8d01cdcaf8e2398f"
+hash = "86e0c7dcad6702597fecb65150da36dd79aafd6bec478987ff418c65053f027b"
 
 [[files]]
 file = "config/inventory-particles/cache/connectedglass/regions.txt"
@@ -786,7 +798,7 @@ hash = "51ba4fa19e93a96643c17f387a6039115810f81eedbd34958332846b7646a2b2"
 
 [[files]]
 file = "config/inventory-particles/cache/copycats/atlas.png"
-hash = "896824e8521e2f6cc20712f130153b54ab9b4d68a708bc22b75ff17ae1d10a85"
+hash = "ccfac1ac0b38604de59880fa33663817c85ead5e19be4da7d2d426f95839a31a"
 
 [[files]]
 file = "config/inventory-particles/cache/copycats/regions.txt"
@@ -798,7 +810,7 @@ hash = "536a075e4b7c37961f0fa789b4fbeaed57ca56a2627bf3ef589ac9e0f0c9f8b6"
 
 [[files]]
 file = "config/inventory-particles/cache/create/atlas.png"
-hash = "999dbca664290bd189848dc2a25c956bced832cd6900ce797803dc09d3fe037d"
+hash = "bf3879af1079de92840f2a867da169eb5ab97d0a1d92bd7b212f5ca9ca2f39a9"
 
 [[files]]
 file = "config/inventory-particles/cache/create/regions.txt"
@@ -810,7 +822,7 @@ hash = "9e8140da8ed819edb50bf10aab3cd438dc5e92775be77873aed68c9d06ef2f43"
 
 [[files]]
 file = "config/inventory-particles/cache/create_connected/atlas.png"
-hash = "f87cc436f69b1e3d3bb91e89d6706e727f4a04a5278fb093bece385d0dd4efa2"
+hash = "c12867ed075e1d3c021cba515616cee9daaec45ed40b44ddc393ce5d0e8b5ee6"
 
 [[files]]
 file = "config/inventory-particles/cache/create_connected/regions.txt"
@@ -834,7 +846,7 @@ hash = "5ded3b21c8bfca85bfd20481bcb6fa8e17c8214df0df53980e1b59e9270813de"
 
 [[files]]
 file = "config/inventory-particles/cache/createaddition/atlas.png"
-hash = "d4873988babcd7e9544176f96ef515209f4eb9927a1996544fc2bb61e6778c90"
+hash = "f1b0ab7f99ead912fafcd436dfa4ca9bab54d38d5403de92fa93e603cadfd23d"
 
 [[files]]
 file = "config/inventory-particles/cache/createaddition/regions.txt"
@@ -846,7 +858,7 @@ hash = "a8915614eed142a3bc236e9bfa5fcbb4e924a7f53d50a53072d95ecc1cf60d44"
 
 [[files]]
 file = "config/inventory-particles/cache/createdeco/atlas.png"
-hash = "1b533a72e1083ec6dc451cafcff57ad2e35bf802db7ab6644e1b97126097a6c8"
+hash = "01e393b9a59841df718f70dde1bd7fb49d0cdf7fe497de8b8da251a52a84beb5"
 
 [[files]]
 file = "config/inventory-particles/cache/createdeco/regions.txt"
@@ -858,7 +870,7 @@ hash = "5045435101b043baff4f6f76f83f12d5f9bfdebd08d2b4a5ef3db5c03aa8c61e"
 
 [[files]]
 file = "config/inventory-particles/cache/dustydecorations/atlas.png"
-hash = "2bf506192ee4f303c5b8a7daa42a315b045d95ce0e8c24429ab180f70a37598f"
+hash = "e65f3fc282918b8400d2cdc3b45e244d4690bde02a72ef9ca6acf32a62938c1c"
 
 [[files]]
 file = "config/inventory-particles/cache/dustydecorations/regions.txt"
@@ -870,7 +882,7 @@ hash = "48079ffa5be10767e9d60b5fb86d6b39f2144a18fc1a24621cca0614e5022edc"
 
 [[files]]
 file = "config/inventory-particles/cache/farm_and_charm/atlas.png"
-hash = "20d3ed38c87de9269881fd4a580f5320b50326f3abce193038dc0ca1910ce004"
+hash = "6f122e127486711825ee61d3a8b21e3e6a1220c5c6f58809c3a870c513738d1c"
 
 [[files]]
 file = "config/inventory-particles/cache/farm_and_charm/regions.txt"
@@ -882,7 +894,7 @@ hash = "376a4ee9afb312d9a3ecc819563a4c3dec88b0563c00051172937be6fa9e7b2e"
 
 [[files]]
 file = "config/inventory-particles/cache/farmersdelight/atlas.png"
-hash = "d09a406315c389d901eb0a158ee08a37a7a5c6db4db8243e4484a91268632133"
+hash = "1766fce153c775fe5cc9bcfbbb57e5ab10f0fc961c2b7508f9a584192cf4893f"
 
 [[files]]
 file = "config/inventory-particles/cache/farmersdelight/regions.txt"
@@ -918,7 +930,7 @@ hash = "2246349d9b710c69a1b19027670754b20d1a475b5300242dbc465f826ba8e0cc"
 
 [[files]]
 file = "config/inventory-particles/cache/herbalbrews/atlas.png"
-hash = "96474290a3906fcdf759011ed1cd690620093ec7656d8cfcca4816e4d7c0daa8"
+hash = "efe75484a2482a18a2022605942cbd13fe217a18f84291eb7d7ae200b7ed0a8f"
 
 [[files]]
 file = "config/inventory-particles/cache/herbalbrews/regions.txt"
@@ -930,7 +942,7 @@ hash = "442cf6fa2a1d954f453b650978ffa2d7dd1c2584fe6112752dfdfb34248c9a0d"
 
 [[files]]
 file = "config/inventory-particles/cache/hybrid_aquatic/atlas.png"
-hash = "ea4c273008f46c418555711cd6e8a1261468f134971a07b92cb161348df3f397"
+hash = "7a946f13a81c091e43d90f04c4526b2875fd7819b34723d93588a7a9d01fa890"
 
 [[files]]
 file = "config/inventory-particles/cache/hybrid_aquatic/regions.txt"
@@ -942,7 +954,7 @@ hash = "f163aa78e6e3aca1c39714f2a4fda2a20dabf28ca32f2fa065d97a6fe46e2ef6"
 
 [[files]]
 file = "config/inventory-particles/cache/hybrid_birds/atlas.png"
-hash = "1ceec260d5d27e08a9a06727972a202efc5d8482f67c158e12a750bd222ead6a"
+hash = "a34616708da333ac720a8c51b898acbd7a09fe294665449a2f2353b439ab2e5f"
 
 [[files]]
 file = "config/inventory-particles/cache/hybrid_birds/regions.txt"
@@ -954,7 +966,7 @@ hash = "5404c539d731b9ba3f0dddc5c48931da64bf2c8c8f476f85b2cfa1035064c13b"
 
 [[files]]
 file = "config/inventory-particles/cache/hybrid_delights/atlas.png"
-hash = "e69e41b61f774528aa82ca1849ee33c3440546854f3314399ab25da10349e8d6"
+hash = "d3791dbc92c0340038a990fe95d2faaead40631f844844310448583c50be002a"
 
 [[files]]
 file = "config/inventory-particles/cache/hybrid_delights/regions.txt"
@@ -966,7 +978,7 @@ hash = "fc2382c80fe9311c339589a099e3de9275190244aeabe0a853292a6962a0d992"
 
 [[files]]
 file = "config/inventory-particles/cache/immersive_armors/atlas.png"
-hash = "269883bbfa1120679c4f92c5b80d22195472b256bb0e3da9d98e93b0bea6e105"
+hash = "8a78ee659fff1a7267b879b208dbfe66bcd3ecc19cabc6f12e645e2c05c53176"
 
 [[files]]
 file = "config/inventory-particles/cache/immersive_armors/regions.txt"
@@ -978,7 +990,7 @@ hash = "4331817653df7fab2c2847af5f48171e2e74da92e2b4f18a29d6a209c885768b"
 
 [[files]]
 file = "config/inventory-particles/cache/kaleidoscope_cookery/atlas.png"
-hash = "e41d612509c3163ef31658f36c44089b3aad676f2f7759eb4ca25e854c3ac670"
+hash = "7dc83ff024439404858e316618ec06990011b7a46d492b7c733b2789779f1147"
 
 [[files]]
 file = "config/inventory-particles/cache/kaleidoscope_cookery/regions.txt"
@@ -990,7 +1002,7 @@ hash = "164839dacc941cc653937074bf854e752ff11513f45d6c916994262d1eda25bb"
 
 [[files]]
 file = "config/inventory-particles/cache/kaleidoscope_grilling/atlas.png"
-hash = "6159794c70ad4ba4c1d2f21fd8ba0628b7b4a4749d38dc5cf37304f12ee9594c"
+hash = "9c19f6061fa406e4edfb584eaf5dd1a9460b42b0e77bef612df2d6f8ed188df6"
 
 [[files]]
 file = "config/inventory-particles/cache/kaleidoscope_grilling/regions.txt"
@@ -1002,7 +1014,7 @@ hash = "2ba4642f8f30dff7aa674675f4a821bd1d73523c53e6e12146c2a4bacba86deb"
 
 [[files]]
 file = "config/inventory-particles/cache/kaleidoscope_tavern/atlas.png"
-hash = "e3ea034557d6343e73af998af5fc7162c500081dd6ddd75ab3d9c628a905f740"
+hash = "38add2b6af655f4f07c7f7803cfd1f6dd3d09b22b90ea0f0090dd05b6369e56e"
 
 [[files]]
 file = "config/inventory-particles/cache/kaleidoscope_tavern/regions.txt"
@@ -1026,7 +1038,7 @@ hash = "d93d22bc07fc89f9f3dfd2d62f009ef2c34a2cf79683f9beb535c01a38bd0027"
 
 [[files]]
 file = "config/inventory-particles/cache/kaleidoscope_world_liquor/atlas.png"
-hash = "91d1d5d3fd4af62d23481ed8f0d9790edb62cd74a2850e32e2ce0716a9ec73f1"
+hash = "86e72dca9b0b426145147ffd958a7d85bec050caf994be05a3b820e685af95df"
 
 [[files]]
 file = "config/inventory-particles/cache/kaleidoscope_world_liquor/regions.txt"
@@ -1122,7 +1134,7 @@ hash = "0ac90d836357606bb80857b5fac0738c6cd14949c1a3e407c1ebfaddec4384aa"
 
 [[files]]
 file = "config/inventory-particles/cache/refurbished_furniture/atlas.png"
-hash = "997a8754c07c22c155195a502f2f38cced4c0e07d64209d6172fbd82d5551ec2"
+hash = "7711cb112e7e07a3134e8beb666c38719cc091cdbb551d672e607293f42b0373"
 
 [[files]]
 file = "config/inventory-particles/cache/refurbished_furniture/regions.txt"
@@ -1146,7 +1158,7 @@ hash = "d3769948bb264955d38391c1750822583c15b05846c300d69d86057839d2e2a1"
 
 [[files]]
 file = "config/inventory-particles/cache/simulated/atlas.png"
-hash = "8fa1541f69a19ffbf697fa5824075088c81f54e838fda27152753f2384199de8"
+hash = "ea22950c5cfee235fe62d98579cca7f0f3ac6ee7f7f216909fa622da1c68bc9f"
 
 [[files]]
 file = "config/inventory-particles/cache/simulated/regions.txt"
@@ -1182,31 +1194,31 @@ hash = "fc7a4d9972bdce241e963944f80521822f38ff358d5986979602f0cc7df1b816"
 
 [[files]]
 file = "config/inventory-particles/cache/snowyspirit/atlas.png"
-hash = "3a5a3c671ab6fc7f7f3e18c06e25e40581dfe3d026b86b7169fac3f3a967a076"
+hash = "7c47f2094260c0b862b6cc23e02cef6bf976478819cc16addfb81491b7d15821"
 
 [[files]]
 file = "config/inventory-particles/cache/snowyspirit/regions.txt"
-hash = "2b8279fb72fafed665b2495df9cbfe13ec7f043e1c81bd89721c5c9d68435419"
+hash = "b7b94f36a9bead5f0ce31c56b5f52bab64dd92ad2f38950c4dac0a5a13b003ea"
 
 [[files]]
 file = "config/inventory-particles/cache/snowyspirit/spawn_areas.cached"
-hash = "d113051603c6c95ba1ca835b261820cea760ec460fc5feb2a59c74f133e9d6df"
+hash = "6def9fbe5d02384f985e8c1edc5b49c7adfe5c7efa2336765ad216e5d5a3e599"
 
 [[files]]
 file = "config/inventory-particles/cache/supplementaries/atlas.png"
-hash = "a9c86c49aa07a257f14dc87fa825fbeedf2befd9817a937068e4c70001d3b95f"
+hash = "c9e40f8224774b4c80efd0191ff4e6ff7191de0dc6437f5d74d91e0cd92d43f0"
 
 [[files]]
 file = "config/inventory-particles/cache/supplementaries/regions.txt"
-hash = "117abae7ee7f72ac6942309b43478660db7959b3b74a0885b5f018c04b683cb5"
+hash = "9259711619243e16e666bd5a72dc617786901e9efd7b01757f3195404c817bda"
 
 [[files]]
 file = "config/inventory-particles/cache/supplementaries/spawn_areas.cached"
-hash = "9b8da59bc4e61f03cd9cffc24d4d167297227a55551f204d30cc0ad32c4eda14"
+hash = "e623029c239a05e054b339a2aaf0798131bae24ecde11ccd46fdb1cf11a0e203"
 
 [[files]]
 file = "config/inventory-particles/cache/twigs/atlas.png"
-hash = "db7f901845d62ec537e726fd3dda66596e47e5da81f561b00930e6144985c144"
+hash = "4ae18f555f5c85bc44880fe5ffcfc01504488913af7241aa2de638a98f0b930e"
 
 [[files]]
 file = "config/inventory-particles/cache/twigs/regions.txt"
@@ -1254,7 +1266,7 @@ hash = "85109847b346f8e2c05c3943b04e56ebc150db6293b7e4dfb8d95f8abe8f45ed"
 
 [[files]]
 file = "config/inventory-particles/cache/vinery/atlas.png"
-hash = "699b3b0df4a9335b4fd3450e90296eaf8ec387ac8add5ab57bab58c3c36d0e66"
+hash = "430cfe54f7cd2fd4a7e11e26bb22d06f6e836cf48a7f6385fdd75b560a959812"
 
 [[files]]
 file = "config/inventory-particles/cache/vinery/regions.txt"
@@ -1286,7 +1298,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "f8c6eb4396312c454c3c7a71fe97f27683fd84e94dedb47cbe3c79bb169ffd56"
+hash = "f8e3eb6dd64849868cdfbf1bb2c6a003ae0dae815f9cf9b9ae0553cd14ce5f70"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -1342,39 +1354,223 @@ hash = "729cd9f0817c7870e5c22d77b4db4b5f98d78c86c6f3214dcb777f5e720ee703"
 
 [[files]]
 file = "config/juxtui/last-panorama.txt"
-hash = "1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01"
+hash = "11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/capture-start.txt"
+hash = "7ab716a7b65653e693a5c1d9fd05103250aa1c504ef3556b0224dccdee54e86c"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/depth_0.png"
+hash = "9a29d9240b2a1db6702101c5e6ca17d0bdf371d7acabb3c621a1f86bfbb48bb3"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/depth_1.png"
+hash = "87e56d6890461766c7c8ae40de4f5b065966144c82ca878910b76d2d82639196"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/depth_2.png"
+hash = "8a17e2868f56300ba79d38eb78a3382a129a49654e77764665ed6f9a91a540ed"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/depth_3.png"
+hash = "c5835add17c7aafb165d406f7843d6f938097b1ca3cf49f2833a8dc1ff7222e6"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/depth_4.png"
+hash = "58e72ce0c80d6037a0f8f807942ecafcb2a0194122ec368dfa0eb88d238e0d7a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/depth_5.png"
+hash = "c66ee741e4ae5a5c6993bff6800f3bfc78e569f68bf711098c4ce09071e5a5f1"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/fog.txt"
+hash = "de5a57feb6128bff169bf713fb0d59adabe5b52fe10743d25683e8980353f7f1"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/key.txt"
+hash = "11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/origin.txt"
+hash = "04908e2f83d91be12e0e392328e360228fef284cf07a37ea7c299b7e500e47df"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/pitch.txt"
+hash = "6161c701c3f37d324692f1c49caccd36af4e39bb6729e9efaae6c922c3fedaa0"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/screenshots/panorama_0.png"
+hash = "3990bae7e540d883b539c0251211bc5bec3c26b72b530abd5eba07b9a57465e5"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/screenshots/panorama_1.png"
+hash = "3d212cdcee37672cec746584bfad0710a5d4aebde77e5ad5010f97e2c208ef9e"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/screenshots/panorama_2.png"
+hash = "759b80631332fb6eba771c5c2db50c80b49b6b7e2b84a69672820e6786500cdf"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/screenshots/panorama_3.png"
+hash = "a7640791daba7504d5296bca0783285e3c70afe338e4b1b28791a7d39d7bbfef"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/screenshots/panorama_4.png"
+hash = "518026ac837f132c526ca70dd924929696d8693249c9a5f7febafe28c9da9eb4"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/screenshots/panorama_5.png"
+hash = "38d3402ad97a4b62cf37280139d2e16238bdc62370a9ed9644568ce9c8273e3b"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/screenshots/sky_0.png"
+hash = "a8f4bff3ef4fc48c571d7da409f5d7f526cbbaf3966ec37a144742bf9782f7e3"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/screenshots/sky_1.png"
+hash = "7bd393bf6541400cd8390e10a16b79ffaea715ff51ec13a8313c8d3c531a4892"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/screenshots/sky_2.png"
+hash = "e64e40ee1d010d01ead38ec2122e70afcc982f35c9de299682ad262618fa00fc"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/screenshots/sky_3.png"
+hash = "d1bb2d5489520755beeb0b94ec36733c48331ab8a6300850561c7f700ca5bbdb"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/screenshots/sky_4.png"
+hash = "de99d69ea2d36bbd53e7d26e125784680991e8abd3a09f6b9259939a943aa137"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/11dad3ab28f66f8503ceb079270a705aeaede27f9845530935f5b32bc43f6863/screenshots/sky_5.png"
+hash = "9e49fe6d506465629edc555d0f2d891b3067e18ee30f5b3d4c4398059ef1723e"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/capture-start.txt"
+hash = "f1b882124cdcafbcd4a68b28336cea7611777effee6d3b80d55dfd07a7236505"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/depth_0.png"
+hash = "3e2dcaf318ed93e17de742cabbbcb4ebccedbd0444c26986dac9d12966440682"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/depth_1.png"
+hash = "779a370ca32ee192911ebebab565ad4bbf69c633543020bf087f17fbd389bebc"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/depth_2.png"
+hash = "263a9977514dd884edccc80d2e0efb5b4da53766085418c57450fa195891d0e4"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/depth_3.png"
+hash = "5fce58e8098b8ca497ec20f5943dcef48ebe973f4b7b4659bccb6c2bb7efd2fb"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/depth_4.png"
+hash = "762718090dc7e3c8bc8063ffadcda3c09d6498a555913692a6b7433069f05dfe"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/depth_5.png"
+hash = "d8c1b199a335dfe11056c2db28958a3b1803b091ead824b6133eb483e2e4bfd5"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/fog.txt"
+hash = "d8382b89c2bed2acf7588af386a1862b3a43040ae955cd958b71be9c2405762d"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/key.txt"
+hash = "142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/origin.txt"
+hash = "76b65361d8daf8626f5cd1f53dda821d96f68b2a4d3dedceb2b505ca2000ae09"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/pitch.txt"
+hash = "0216b5ca7d778be9c83c1ab3833633a67a8216a78140957e2547da4c65dc14a9"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/screenshots/panorama_0.png"
+hash = "c7d4605ad5c888c2fa9d99935529bec107f52550d780ef8ded2f1922382463c2"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/screenshots/panorama_1.png"
+hash = "eae49e6c41cf65a9a96882f3a04e6ec3364f2a0017b595b9877c5abdcdaab8b7"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/screenshots/panorama_2.png"
+hash = "fb3e322733c5b931a1fb84aa2801245a25ca433397d6c07e6df0658fd86ae576"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/screenshots/panorama_3.png"
+hash = "a62ee99237cef72f8fd0dd7b4da0f8f87ccc2cbb64032aa2f4212b7d740d0296"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/screenshots/panorama_4.png"
+hash = "c7a2ebe083570ca8a102d5c068ad61a49647b09d6f71f59109f952f0da587e08"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/screenshots/panorama_5.png"
+hash = "92beeed08503d528ee1bb91602040f3630febd9ff632567db1405b33ab7a4060"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/screenshots/sky_0.png"
+hash = "b1984af7d1a7b724f5c30417b0879d565794e77397f859f152cd3c0a648eb133"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/screenshots/sky_1.png"
+hash = "3175c2daff96128fe5cd69d3f1db05494095f62ac0c7bce8e8049e28c74bbcc4"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/screenshots/sky_2.png"
+hash = "dc87a253d6955381b4401e459474a257a55c8c43e3951d6df857a99f407dd4a4"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/screenshots/sky_3.png"
+hash = "c33947ba9a49f60b0099c4c7842c6e8900a6f59ab99e57b86cec4c57dc61eb4a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/screenshots/sky_4.png"
+hash = "0617b2b8d80f7d6754f35eda3a75b55328355636452c31a91a9ceb6a79ecba8e"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/142d4d46b0a75e69e91ddee2aa67659c27c156910db922385e55885e6ea8e9c8/screenshots/sky_5.png"
+hash = "8d75e98e5958bf8ed3e56d47293265b92ed30199b01eb1847d8c7c485380bce9"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/capture-start.txt"
-hash = "f9bca4984bb32d3724d969ef5bd9832cf7f3ad21e5468646e07c81df5a495894"
+hash = "5079a40b2f6dcee7bbf887f22194a151a3e81802993bc7d16db0cec5b9de2bac"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/depth_0.png"
-hash = "d1cbb418155080dcaf74cb049ae8744af366abdfd82ffba9f2e2821f4acf068d"
+hash = "f6528bd0d585db3da183131fa45baed56b0fa6c4985312e7bd632eb7b62c4781"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/depth_1.png"
-hash = "efa487a1f7ee051a14cf62f7b48c7f09971a3763c6e5d40653399ed49a70c119"
+hash = "e3e2e9da5e6a4a6fa75084eb87abdf8a23eaa4ab5f82840a482e2882b0324d6d"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/depth_2.png"
-hash = "721128c93b843bb337c266fc00cbcbe5858eaebacc7282a124d34ed533db33a4"
+hash = "22d0c9488ae33bdbf26aea570df75cf9e8ccde92d9dd11cfc15d7f41cee33443"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/depth_3.png"
-hash = "88e140313f03b31228f29c55162151c8ec79c8b8104f852e282626e8e9163b9d"
+hash = "1e3930dfd357dae8ae4afd323209dbc6f520f7bb4669213e0a75398a66da00a1"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/depth_4.png"
-hash = "ba74f420763caa965982ceb50e7659213017fc39871f5af5332b8e3bca014fa0"
+hash = "753abf0b7e9b4349b0faae98832671d9a746dc019f5a0c523b05789618582d31"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/depth_5.png"
-hash = "84db4520ee337d217a70268b4ca248e6c87ba4e478883cd1cf86cbccf47ee58a"
+hash = "2a8b1ca94ef4697219fb8e01674a2f3a1bde4768672e527accea92a7d92314bd"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/fog.txt"
-hash = "23767664bf4967cfe69ad636c11068eaa1114dd8d34f85966522a4eeb735702a"
+hash = "3adb720792715cb72edae142095142a87332d35d8f9c67ba4707d868daafaf4d"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/key.txt"
@@ -1382,63 +1578,247 @@ hash = "1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/origin.txt"
-hash = "992bdd80be17acecdc91deab7475b2ba6724efe12785a3def96f31a20aede630"
+hash = "f9edd6a8a36cd47408a24ed95141f8fc97101e7717b120832d84ad678e5bf4e5"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/pitch.txt"
-hash = "9b1d54ce807d9aa0a466a6aa24a91ba86eef49e9230b335b0016dc7b3ac5f9a1"
+hash = "e6c60a2f199502467c644a21c967ba26940ae1a91bd5841154f78badc29ede47"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/screenshots/panorama_0.png"
-hash = "2f350729ac14c4465b99dfb61eaf4d60f8159d9a03e2d5fa63abd290ee6b6745"
+hash = "84fe2220592ed63bb41bd3067455f500c889763b09598bd11da645a66329bdd9"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/screenshots/panorama_1.png"
-hash = "288f5ac5c4cb4cce3068062fcd0ba3f50b44650ce7da445751bd078ef5828394"
+hash = "c2db920904c354b099e11e3cbbd450903723d73203c211c780898cac1ed8a848"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/screenshots/panorama_2.png"
-hash = "7d828e20a10cb21561584d3b85ecfe0c95e29911a7496c8d888b21cf36b299b6"
+hash = "f67c988e7ceb509b8e476741531d2b81a5e643b828f7db10eb11a2d999d71bd2"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/screenshots/panorama_3.png"
-hash = "02ff7ce900004de1788c18f327de1230462c8f957c14978be11888482de0b795"
+hash = "bfdf3c8f5b9e2fd71c1daeaaf7578c03bc463e697056c708e9acbc7e165d37ec"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/screenshots/panorama_4.png"
-hash = "c1195e1836cfb41ffffe6055ffc0016329fe5e1becc23e4db231a48fb245734c"
+hash = "2bf96b3dd1c7b91fb40d519bd58e2c0a89f01c1c23d5fc0b56d46b5f2e7e4455"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/screenshots/panorama_5.png"
-hash = "398316799f4536b469a6a98c7a6ebdc1ff4cd261320e6431487c843a17601dfc"
+hash = "bdd7a7cba997bd2461ff90f4f3dac5f36e1469a030e7017bd0a068a31ceb818f"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/screenshots/sky_0.png"
-hash = "633355830365ac1accfeb65403f224f8ff5a02480a1d19d3249bcc9db41dc19a"
+hash = "8b7f57a6fdb33973ccee41611155ef66337c7fe5d4d6bb133d71de61b980aa52"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/screenshots/sky_1.png"
-hash = "81721d778a9b18c4670f835148b04f97c4e0b797e7cda540d3f323fe770d06ea"
+hash = "f46f9a5fe0015384a37847ab2dfbc4a6b70d2e6a1c6c87f9d9667b2239c2a18b"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/screenshots/sky_2.png"
-hash = "72ebfc351eba6b721394c21abf1b09f8764c3b41dcb318bc348f370c5693db2a"
+hash = "e693090cf1e1531696f98926bf01d35b1fb01cfe1740beb3212be207572d5e78"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/screenshots/sky_3.png"
-hash = "b3b4bd1572456487976da1876aca810a5efb9e520715a5c68058af54bd34dff4"
+hash = "bce017c41827977da59f38e3b69aa58a3bc4a43c902f8f2ed7cca9a4599f0246"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/screenshots/sky_4.png"
-hash = "c9c842c9b3d7f087de9bba3225110d28f0333e857150b4d4e2b5b24c55d5e43b"
+hash = "e1abbc1a2ca9c805bf955ab98e3393a7ea858fa70b59b65bbb3e406b38d5c7c9"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/screenshots/sky_5.png"
-hash = "bf6e4d913ba3755fcc4c73bca7324af4423f49e759b502a1a424824944b00273"
+hash = "ab2cfff5f2bd3078ebb0029d1d1e04e2393c81b6b179396db86d928284461286"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/1a41f8be4259858bed1015de2a722e62b560c91cff43f438ae705e9c9d2c2b01/yaw.txt"
 hash = "4ccec3daac6afc6723693872eec96569791c81f20d6e97690e1482cd768b042e"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/capture-start.txt"
+hash = "fba8488b867bc146dad54e25b63bb28e46208320d6644342d42300be6e44f941"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/depth_0.png"
+hash = "2341bf65a4fbc364ebf45287f982dffa41bf06bf925b6f6565afca4fbf79bb1a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/depth_1.png"
+hash = "d5f560ee0b4daac1d371e456d323ce5a31fc8aa3eda63a26c826d9bafae81293"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/depth_2.png"
+hash = "a6126ab62f4f79a2b5b52af5c09aa4f525fb2ee6eac2582e367f183d5babec85"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/depth_3.png"
+hash = "a9ee3f517343178667fa8d07b1e3c2695e213c527c8926272d15e22c03869b1e"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/depth_4.png"
+hash = "58e72ce0c80d6037a0f8f807942ecafcb2a0194122ec368dfa0eb88d238e0d7a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/depth_5.png"
+hash = "c7dfd17f5b635f5f4fd657e472f65aa1a9f79385f9ac9b9aba3aa05f8abee8ac"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/fog.txt"
+hash = "d98ad377dbf2ae63ab921df3adb7107b5488f40f40b2632aace055510b624295"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/key.txt"
+hash = "22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/origin.txt"
+hash = "be9b442dbf16b57111d15d4b54ad67e20d57a3353188e15aae040654aa6e793c"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/pitch.txt"
+hash = "48dba4833406bb04e60d741febd80dd301601aa5bd0f9e633cfbe4faa95afd19"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/screenshots/panorama_0.png"
+hash = "b3e36a34eb1a4260bae88a5543ebad22d55ade80c64d5b6440c790a55d97d95a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/screenshots/panorama_1.png"
+hash = "85e92bb5747d15550164c4f43af883d7d220016ada1939becac5ed69430d1435"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/screenshots/panorama_2.png"
+hash = "da17b7e96a2e67b1883928d439c847c1831ceededc2d3da69a9fcadf345a4590"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/screenshots/panorama_3.png"
+hash = "588e8234c030ee70502ae5ee6a769da8a59c289e1a59c65cdea6de3274c7eaa9"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/screenshots/panorama_4.png"
+hash = "715daf128eee5ec04dc658ab168ad12037c2ea71bba8cab4eb772bdadcb088eb"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/screenshots/panorama_5.png"
+hash = "49ef60cdc1507ad3e6ed5018c3b199ad646f08b410f327c9b3fad5e2457938cb"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/screenshots/sky_0.png"
+hash = "1c6404029c101d20be1ecee23686a43a15fa75196591945d6f43cfdbbbc70367"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/screenshots/sky_1.png"
+hash = "edfab67685d086bc6c6374e0782cc462f9fbdfb02c4da497151c606c50f3a0f1"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/screenshots/sky_2.png"
+hash = "6e1bbad39d840fc880fcf6d1d1cdd3ef66223221001608a5ccc8607e6ee1e170"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/screenshots/sky_3.png"
+hash = "b62deef5dffcabb62aa6c0b3b945832edebaaa252cf404eb773a80336e8fd2a2"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/screenshots/sky_4.png"
+hash = "9c1d6730b292573c77d25a47e7efec2b6f8f3d6f8774ed825d8ec1a22da28993"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/22da86d1c866d6d01f47d46d87bb7ade088071022aee120e24c0adbd81354e2f/screenshots/sky_5.png"
+hash = "2f57d45f270f831bd1ee593a02fb395e6e65744a9a5b5d3f53d59a968bf6f97f"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/capture-start.txt"
+hash = "ecb2ccfe8b891203efd8e80abbf7f84908cb2f70ef77b02b8f771670b4a44a88"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/depth_0.png"
+hash = "e4bcf5109077438c73b2e7f4070992ce254b9683738778a587cd632d6ead9ea0"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/depth_1.png"
+hash = "7329af093dd38675a9dbe9fadf15fcbeeb803c0efb3309af48a462137cbb296c"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/depth_2.png"
+hash = "57743cead814079d64fc1dcf458e64d479fd6c8377459186b14d362b60cace90"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/depth_3.png"
+hash = "e67df058aff61fcfd67cbc7a89f6ad7053768186418004ea528a676e9b37237e"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/depth_4.png"
+hash = "02a8bf24535efd5b6b51e8454a9ffd26b77cae2e76582c98ddcbe2cff4e067ca"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/depth_5.png"
+hash = "2ca7c16825559b17d41bd7a39fa0a30abb8b7501873889b9bd87fea1d0875125"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/fog.txt"
+hash = "cdda480941b94d6bcc05f721328ded6b455b3072b2375cbb5f623c22f272c866"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/key.txt"
+hash = "3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/origin.txt"
+hash = "08d278a9aaa3b548bae9e30a6f4cbffe40d5428eecd2bd27f025cdf992356a0c"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/pitch.txt"
+hash = "1b947d6edd4faf8ed57963615ee64717eaf04ea7647214c39a8be34b019a70b7"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/screenshots/panorama_0.png"
+hash = "2e12b3cd0b6e17574883537932516ed152076f49b7f58ff2f251154cf38917d6"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/screenshots/panorama_1.png"
+hash = "d72e07de28f18012157a13103193392d7c669d57a35e03e754528e2894b0a102"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/screenshots/panorama_2.png"
+hash = "3d4ebf409f55bdd913115c257b58e307f261023505c9e8587a118ddd074bed5b"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/screenshots/panorama_3.png"
+hash = "e8ae76a60dc1e8a8de60fb1b03531516e87f280b44589d80b73dbe381232cce8"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/screenshots/panorama_4.png"
+hash = "31da307276cad17f16548d8335fce91069e9c625c8fdfa951c61675507edf501"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/screenshots/panorama_5.png"
+hash = "0dd05ce9fc216534d4b274289bbd546a6cbf3048c26ce22613af8abe7ac8a62d"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/screenshots/sky_0.png"
+hash = "c651fae41b1a881d267d20960d889a6906cc836beebcab439c8e5be703597ccc"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/screenshots/sky_1.png"
+hash = "9598d4de339960eaafc41d9c26493656367ea72c94ad6dfe46530b80a6ea71ee"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/screenshots/sky_2.png"
+hash = "0860b5e075c3f77b26f61f8942fbf529cdd70123adea618421bcd329917914d7"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/screenshots/sky_3.png"
+hash = "b632a0a50e199350ee417c9dfbff091c1eaaf8b6ad6cfd034e134a7d85d95c6b"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/screenshots/sky_4.png"
+hash = "c366bad21f110a1563ecfa21338e173c591297bbb50b98da68ca519f89c27aae"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/3b31b97f7e394c1b451a3fbd8064e9a49890d7eacba5a77243e64e9b2d09a200/screenshots/sky_5.png"
+hash = "4319b59cfb5dcd81830983f23813c2372426a9ea27393ba3faef9e1a8d44f674"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/411b5590ae9bc2b58edb8ffc8605bff8d6d0ff0e69e245963a04b06e59b0e053/capture-start.txt"
@@ -1719,6 +2099,98 @@ hash = "98fea249ca9338088a01f542a3ece936cd9255735a5ae5887ee521c8f5853904"
 [[files]]
 file = "config/juxtui/panoramas/v2/532eaabd9574880dbf76b9b8cc00832c20a6ec113d682299550d7a6e0f345e25/screenshots/sky_5.png"
 hash = "591fcb37fc0c060aaa0064b510123b99ba18561d624b8dde0098a53572ee887c"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/capture-start.txt"
+hash = "ada7c20d30b72718e86bf722f6b8a2784cedfe4d30c55fa5c214ab9ef28557ab"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/depth_0.png"
+hash = "47757727416d27fa71adb0ce6c6e04009f02abdb290c0bfc393d0662c46d4839"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/depth_1.png"
+hash = "b55ff3241554dc7f291229294d4da33b5c9adbaa5546e96f62f1fa7d8694718b"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/depth_2.png"
+hash = "6f083eacff426a417aeb5cd9ba486f835f34b173f368dc159742db6ab8c085f7"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/depth_3.png"
+hash = "e93bbbcd1a69b7d7917a10e176e8d6ce13a31bf0f2b5d8cb36807b46b9b6d0d2"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/depth_4.png"
+hash = "3051821b88cfdc3dd61fcad0183ac5be8b01bedbf52206e0c59f3a08f90261ef"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/depth_5.png"
+hash = "874e60a9201c4631c42b1c8cbb9473b40c3e6e2b8b45d0ab5c488ce0aec0d9f2"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/fog.txt"
+hash = "4dd7f515e820e7a892fd6de18798d379bca9e4ddaba871d648db81e747ad5d8e"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/key.txt"
+hash = "6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/origin.txt"
+hash = "a2b318ec3d7bb2ea1308605e4b8832717e46806e329d88aed1cb6889f8412531"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/pitch.txt"
+hash = "8444d5b03328c149f418dbc6ca9b6d327c1fb3e63a8e088436e4d6ec9c34c2f3"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/screenshots/panorama_0.png"
+hash = "26c1079370632f6ce8f6ef098eece01ec86415612f951134f050aa2aa38b67f0"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/screenshots/panorama_1.png"
+hash = "bc7cb4fa2a782c6c277fdbae863db187040324f5980ee17e80146c92556a8c48"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/screenshots/panorama_2.png"
+hash = "a7e95c8a5a778a6b7cdc1e94f1f12d444ba475fe42c0f770b88feefb322f510f"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/screenshots/panorama_3.png"
+hash = "e271c5ec07e80879900f0387f8dfe1cbb6f3416707c07cfb5fe0f6e8340076a5"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/screenshots/panorama_4.png"
+hash = "59753f77c997d930bc9ff1702eed99f3ccf7f83e69fedfbe95b71ac1c329ece4"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/screenshots/panorama_5.png"
+hash = "e39a36441f145b8ee1b7297cacdd6858cd2e818f470b785f191cb5d6c98c6c71"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/screenshots/sky_0.png"
+hash = "c32eb8c1564ad92e16eb358aa422e369f21bad5164776cc6ded4cfdce9124d57"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/screenshots/sky_1.png"
+hash = "e32bcdd22f2db5adadff03a44ad3cdb4f75cb953ceb8b2b2a12018dafd68944e"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/screenshots/sky_2.png"
+hash = "c6583ff1bee2a23b043089a08bc534dd77e250d78f09c092741e4215d03b013e"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/screenshots/sky_3.png"
+hash = "1205a317187747f03b306b2919cadc1829b5047966b926f551d98d7956dee564"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/screenshots/sky_4.png"
+hash = "11b10a228359b9ba2809c4e61336ae449d940873d79d3f751d35940f92c74272"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/6416b4adae1ad631e9632c6ab56b56d302ef79dec60bbbb955d1d9234e6aa56a/screenshots/sky_5.png"
+hash = "87b2e2e4a14640c55b36c8f2604536dd3d70f0b882b21696fc3329953f2507cc"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/7000b5881db4910cafb3aac0f12f703960f017c41345cab1682162757172f9c4/capture-start.txt"
@@ -2013,6 +2485,198 @@ file = "config/juxtui/panoramas/v2/88c4be41eb6d0de089ca09e0f25170b290430d851d43c
 hash = "373ba84bd6c6a302ef46674c6ac429fe572ded16988a2a7c29c1f866e0804d69"
 
 [[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/capture-start.txt"
+hash = "b89271a19e2ff83d9401e772cb346a20480442002581bc82b1d7f080c47f30e3"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/depth_0.png"
+hash = "58e72ce0c80d6037a0f8f807942ecafcb2a0194122ec368dfa0eb88d238e0d7a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/depth_1.png"
+hash = "58e72ce0c80d6037a0f8f807942ecafcb2a0194122ec368dfa0eb88d238e0d7a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/depth_2.png"
+hash = "5f1cfc3afdbfa028fb444e711b6710edf0e9bcd971aec4c1612ca96fa28658d2"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/depth_3.png"
+hash = "cd2e30fef710d4dd9de7b9497e2e32e9f06f6c004c4f1a15aee5dce1d01acf1b"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/depth_4.png"
+hash = "58e72ce0c80d6037a0f8f807942ecafcb2a0194122ec368dfa0eb88d238e0d7a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/depth_5.png"
+hash = "ac6e90686be1ad7658b32d41b68a8d5e2037545f4a540c05e8554088fa8748dd"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/fog.txt"
+hash = "d98ad377dbf2ae63ab921df3adb7107b5488f40f40b2632aace055510b624295"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/key.txt"
+hash = "8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/origin.txt"
+hash = "be3811ac13d46141e1c257e19d9e4cba51ff5464768962e412afef4d123b3612"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/pitch.txt"
+hash = "aa16ddb3c0424fccc84bd6a6dcd767907863e524d73580cf62e114e142d8499c"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/screenshots/panorama_0.png"
+hash = "5992a9496793a888ca2c6dbf34cefb4361b32c5fae17423807ad0f334479caf6"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/screenshots/panorama_1.png"
+hash = "ae88d7ad27ae2a47f25a87c36d6d66d271ce0433f00a5265df2083d2ae7b30da"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/screenshots/panorama_2.png"
+hash = "82ac0af787e46550ce28baade3f122789fd03d086d8b261d435bea13014d27ff"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/screenshots/panorama_3.png"
+hash = "b7e318044a340eb5d4bc530ca2e7593a1e6c5126e168253c29c7ca465317e43c"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/screenshots/panorama_4.png"
+hash = "67b348e0139145e024d153e45bd1556644aba0916c65540d8ad191d8ff6d318c"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/screenshots/panorama_5.png"
+hash = "3ffb850dd12352fb54ed83bef9c630e2b6930a89fe7dadb50fd18041a72b061b"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/screenshots/sky_0.png"
+hash = "f45e83c31986f1ce04d9e63e682f229a7ca468374eb7243089e17e5a497b82a7"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/screenshots/sky_1.png"
+hash = "a55e8bf46ba3d22c655aecd9cb91adfd4ff701b7296331adb64ec849cb99848f"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/screenshots/sky_2.png"
+hash = "046126f8d36f739fe379a5682ce9c8f61ff17f65f576761049c986c4baa47f0b"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/screenshots/sky_3.png"
+hash = "953d02eedd2959224618708da1a7191172c950de71fefc4e801042e92720d818"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/screenshots/sky_4.png"
+hash = "db4fca1cb338ffbecb716045b86401fc2af784b5dd22e124dbc173ca09eaa70a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/8e5933469a9a99963ea170d4860126923e83d90b938512735aef8e887f504f45/screenshots/sky_5.png"
+hash = "6046c97773c64d14011977e7adc90244cb405422941a8fc0f7ee323d57c85e24"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/capture-start.txt"
+hash = "f18e286ed281a08f26d1f7e5f320d8442fb3ce8c587c4e6dd881c8f3b7ca8d00"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/depth_0.png"
+hash = "e919661c6124cbd905c04670efb816b66edb3f1dd9222a21e44f54512f48da04"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/depth_1.png"
+hash = "74255aac37afc39c042f8726de04f45675e49b3685b2505cbc0607271481c9dd"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/depth_2.png"
+hash = "cd269422327edafa148b80798f346ef724542c6bfdcf169499dff1443a2f3640"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/depth_3.png"
+hash = "ef18d29eb128fcd25e5405490fa91c16fbd9acff52203cc22bcddb7c601e4e7a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/depth_4.png"
+hash = "79fe759b74e4edce8751494e8f481c803aaf6c629039639183c1c25d13cb886f"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/depth_5.png"
+hash = "888f7cc234461359255ee4b9adeb4c667c98ff903e16f2de50e7d9909c2b9964"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/fog.txt"
+hash = "d98ad377dbf2ae63ab921df3adb7107b5488f40f40b2632aace055510b624295"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/key.txt"
+hash = "911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/origin.txt"
+hash = "363380183ffd296df5a06cf16f21918bcbbc96741b423bd8c6f3086f5cf303dc"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/pitch.txt"
+hash = "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/screenshots/panorama_0.png"
+hash = "1d8d1bf508881aa57a488702c7354d4442ea23eacd8703afbde5994166546a64"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/screenshots/panorama_1.png"
+hash = "6815f18b9fdf7be928c31e37085bb35d2e15b944ed52a43a38ef614afe0b125b"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/screenshots/panorama_2.png"
+hash = "dc96a4147b90ad86f75d8039f7d8e51d9160872dd0b7e45676de5cacab95d049"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/screenshots/panorama_3.png"
+hash = "4a14988398141d5ca801a4a1349602ce2bee6691d6611620e42bbb63158a51be"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/screenshots/panorama_4.png"
+hash = "cab63ae0949931ea48b2aa04f4ba13c1306483a525184a81d3e26570fa88d3e0"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/screenshots/panorama_5.png"
+hash = "71a7b19a4271407b367f3c41c6d50227c123d914d102524d7f1a2be22455f17f"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/screenshots/sky_0.png"
+hash = "2323d4b5c28880bdd5ff255f552642da22beadd45a44fa526181db48b3b2b4ea"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/screenshots/sky_1.png"
+hash = "4d4943ca7c9f21d0e099a24332832030fac0fda62f71e36a37b4dcc0b7d1a83b"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/screenshots/sky_2.png"
+hash = "d48dcdd343001b11a1825ffbe450f3af62a4d0aed899d7f06d3b6983566c7cb3"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/screenshots/sky_3.png"
+hash = "c5ab6d28e5bb83667cc3c394e2f4a1e54feaf32218c64b792d68c0a33c3cdb9d"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/screenshots/sky_4.png"
+hash = "e39b60ef3d2f602e91192bdd9dd5774856a45de377f3ab7d033f2889750b57a0"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/screenshots/sky_5.png"
+hash = "b90900ef3a0e2b41cd69e6cdb615b10e3fd221829b1d70fb47140cb7a066a448"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/terrain-v1.properties"
+hash = "791340e89cf9255fdbeda6b0603caa079ea5eba4b080dcd64a232c3792076c3c"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/911d5dc1907660d49b8cd68a8de1e8d5d4bd59eec3da465d3b0e87422421f78a/yaw.txt"
+hash = "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+
+[[files]]
 file = "config/juxtui/panoramas/v2/a3212e87d6d1af2f4e6b98c6c76f13b200212ec0d5791a18aeef8aac7be7eaf7/capture-start.txt"
 hash = "ef4235c3f9168272193d87af1d1c049f8fc53b8ae24e2a3b6234155aabc879f8"
 
@@ -2203,6 +2867,98 @@ hash = "a2cc7ad6232f1a0aa6a4f652fdd393123a1a06a81272cd98d7b23d1dd313772f"
 [[files]]
 file = "config/juxtui/panoramas/v2/aa3b98bc7c4682ce6d8f4116ea8be73a550f412cd87cb5a2eab0f27991b4db74/screenshots/sky_5.png"
 hash = "99f075a81bcb80a203dcfec840fff7069aea05b098c1779c71e97c0cd3660e60"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/capture-start.txt"
+hash = "20b008739045cfdfd85f63ad43dcda0e94e023863238b13c1589bc305d6b1556"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/depth_0.png"
+hash = "fe9b035bb69b5ce99dff678c7c0dc089543a3eedf6f694cc54a9715fb9348920"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/depth_1.png"
+hash = "8c7620ac940bcc9c4443741fff08687395de1b53ef058d8a60e613553924e56a"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/depth_2.png"
+hash = "02a1aacfad18a4d007af1b898f028252daee6aad49a3aab40a3de59ba773395d"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/depth_3.png"
+hash = "9980dc678032e01691adeda3a44cc91d9623409cb3d943d747188d039a56db20"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/depth_4.png"
+hash = "c15870ef38c4117c393520538ceb7e9bce77bfc0d76123eb8d4cd288ada84490"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/depth_5.png"
+hash = "c5ced0d24d6ed9ffd70de65f1d0bcff32edcb042083bd9cb487fcc1b03ba6b2c"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/fog.txt"
+hash = "8c51571a48a7ffe1d9e9be6afc09ce18145da5fe5a504d2dcd3a772a52dd277f"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/key.txt"
+hash = "b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/origin.txt"
+hash = "5e0df64a0dc79b41dbcc34879da19547be1c1cd8d78d57e340dfc42be6a2da68"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/pitch.txt"
+hash = "b508e736988befc8fde2fe5f422ce72679cc1a061eb89455221d46487aa2b69b"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/screenshots/panorama_0.png"
+hash = "9b73d4f2e8b6c479c3d58ef9b214e9965bedfda4eefd23fd815a313cd5bd04fa"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/screenshots/panorama_1.png"
+hash = "334abd5ea1a734d85587d9aba25a3859137bd27457513275c65fdee8444870f8"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/screenshots/panorama_2.png"
+hash = "abab0193f30b0ba5aff77867a2f4e7395601c7c417c51fe51e9c3ed9316dd445"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/screenshots/panorama_3.png"
+hash = "5b02007156c0000d7226226adb9c540b90820ff12af127e7d667bbc249cf9441"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/screenshots/panorama_4.png"
+hash = "d378d11bea91fa400413a93a199b52665d643a635d730a80a84aab56cb4050ee"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/screenshots/panorama_5.png"
+hash = "35c804fdad60468dea6c74b18ae64080a76fe5b570bb5b1bc20a72bd3a53dc41"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/screenshots/sky_0.png"
+hash = "3c184b58ae6ba5e6e97fe72cd1fe2b90593152db5ef94c4c521c98bd5ee28f0e"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/screenshots/sky_1.png"
+hash = "415792c4ee6f0a90af110477f28c3c97ec0c7aafd82cf916f4c19f192e15b3a6"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/screenshots/sky_2.png"
+hash = "b06f5caeed4a3ee0ae276bbfb8d9f8b8af9279a0ea8e2a57533b1e9029767e5c"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/screenshots/sky_3.png"
+hash = "29cf7cf86a003afecef9b763ace3a08c1566b81d4b2506b25cffad35e7ac74fa"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/screenshots/sky_4.png"
+hash = "cd7cd429764a1bc1fe1e275427c4f152b1641ca43fa47d1656295124fee8ff40"
+
+[[files]]
+file = "config/juxtui/panoramas/v2/b555a3aa145451d49597e6197f2986f3656f512869270fdc11e5ff960ba80b47/screenshots/sky_5.png"
+hash = "fe57638e9a65051b6fa2ccb94b87b5623952eb3c5901c4c8ec74e9683e5d1420"
 
 [[files]]
 file = "config/juxtui/panoramas/v2/cf6227998a1703981ba677f82b760a6e6ff34ebddc6ab6685b2c56b1d1932689/capture-start.txt"
@@ -2470,7 +3226,7 @@ hash = "052a7c7dcd2003c1eaf95b5750199584897fdd5e7c1f3d544e44e0bfe26778be"
 
 [[files]]
 file = "config/obscuria/aquamirae-common.toml"
-hash = "20dc19ee7ce23308c0b4c2c7d00d37cb43695dcf73967260b5ae45e42ffac1ca"
+hash = "a70fa3557963cab70b6710a9fa02e6b45a8643e2cff82aa8d986ef0954cdd2d7"
 
 [[files]]
 file = "config/obscuria/aquamirae-early.json"
@@ -2510,7 +3266,7 @@ hash = "de10e4aa40a374af7b106ce2859610f707ba9d3b2d7fa363c96243619d3e75a5"
 
 [[files]]
 file = "config/paxi/datapacks/larion-deep-ores/data/minecraft/worldgen/density_function/overworld/depth.json"
-hash = "b1a7c1d1a0786caa232a0f1d0393a0e145199c2289dee754e2140b592f7dc697"
+hash = "b9dd6549fd6248175b501860a40ebac9732efee2f8ad4bc5919c9e5c78add9b3"
 
 [[files]]
 file = "config/paxi/datapacks/larion-deep-ores/data/minecraft/worldgen/placed_feature/ore_copper.json"
@@ -2550,7 +3306,7 @@ hash = "489881724a4c7b2c3e8e0b781f88742b45f562821c2c01e2f7cc95217509a626"
 
 [[files]]
 file = "config/paxi/datapacks/larion-deep-ores/pack.mcmeta"
-hash = "ab374f478aeff636cf427e0e2f9c0036eb60727f7e86e6db45e53978f00db993"
+hash = "0ca8b85f7b171abf8d4d8bb2d392ae74c951373542a1a526496e851b1b62ae9c"
 
 [[files]]
 file = "config/paxi/resourcepack_load_order.json"
@@ -2559,6 +3315,10 @@ hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
 [[files]]
 file = "config/paxi-neoforge-1_21.toml"
 hash = "a4187daa91d863f90dacfcb443e2f062fe3ddbaace98cfdcfa8b3cc558f1f250"
+
+[[files]]
+file = "config/perfectparitypg-common.toml"
+hash = "3a90e0a6f1d98de4eda5391214bb6d27c1883136de603f909a77789089339875"
 
 [[files]]
 file = "config/pickupnotifier/pickupnotifier-client.toml"
@@ -2806,7 +3566,7 @@ hash = "2064d2e76459999ddce3fc9ec06f0558b4b8b7872c06bdef2f687b09977c7f32"
 
 [[files]]
 file = "config/roadweaver/structure_cache_overworld.json"
-hash = "a919cdef5f3c85c0ea3fa37122a8d481f755fe2a2511307a99325bf9fa2362c0"
+hash = "8081a0d7c40f065ce1fad5a7ec7392b6d735a933b86a4195170f624b1d98b073"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -2894,7 +3654,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "78b54e3b85358664a020526435061a6c1a6280d8b6935a8dd3df32767e879429"
+hash = "64af610082ad32c2a93597891aa36fd0228ab947ef452afd91c60545ce00bd4a"
 
 [[files]]
 file = "config/sound_physics_remastered/occlusion.properties"
@@ -2906,7 +3666,7 @@ hash = "bc029afc200ba2fba522a27245d65c8e5db0f20cd0eddd5873a316054d962923"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "3fd8d82b77177c7e590287e30b2de62a20726ea0a063f1c7814752f095da28fc"
+hash = "89f5cab50e81e0c803bd1346fa165d4c3cfebdab7871d0c95d25e2013cc69a4a"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -2937,6 +3697,22 @@ file = "config/spears-common.toml"
 hash = "35c2a80532515605e4333b455a1c0c5d3853819b903d1d1261bf66c4b7f880e2"
 
 [[files]]
+file = "config/stack-to-nearby-chests/locked-slots/Larion retest final.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "config/stack-to-nearby-chests/locked-slots/Larion retest maybe not so final.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "config/stack-to-nearby-chests/locked-slots/Larion retest.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "config/stack-to-nearby-chests/locked-slots/Larion test.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
 file = "config/stack-to-nearby-chests/locked-slots/New World.json"
 hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
@@ -2954,6 +3730,18 @@ hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/stack-to-nearby-chests/locked-slots/Test.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "config/stack-to-nearby-chests/locked-slots/larion test (1).json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "config/stack-to-nearby-chests/locked-slots/larion test 2.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "config/stack-to-nearby-chests/locked-slots/larion test.json"
 hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
@@ -4310,7 +5098,7 @@ metafile = true
 
 [[files]]
 file = "mods/wwoo.pw.toml"
-hash = "68b74b23a76eaf8a5ed82524b581a69caed0a0139176f01c437c9b3fb0dc094e"
+hash = "278e937af773a3094778f480b037ab15f812f8a559d87264062ca6cf8c61deb4"
 metafile = true
 
 [[files]]
@@ -8607,7 +9395,7 @@ hash = "050c4c79f99abdae66aade9b284c008835fdcb2d75c8430f7f5d335c16243dbe"
 
 [[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.3.txt"
-hash = "2f182db4a426a87de9e3c47926c54a84850b3f421d38521fe4637425eca5242d"
+hash = "7c586795f6d4c6c28d27be50be09f9911f6bef4febbe27f752e9fbb97f848df5"
 
 [[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip"
